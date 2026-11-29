@@ -1,5 +1,5 @@
 {
-  "version": "20260425",
+  "version": "20260426",
   "TA_NATIVE": "false",
   "AD2_NATIVE": "true",
   "ADBERT_NATIVE": "true",
@@ -14,6 +14,276 @@
       "extra": {
         "display": "passport",
         "extra": [
+          {
+            "title": "線上購物 20261130~20261206",
+            "subtitle": "20261130~20261206",
+            "type": "sub|textonly",
+            "thumbnail": "/black2026/20261129_1001.jpg",
+            "extra": {
+              "extra": [
+                {
+                  "title": "SHARP 夏普 480公升經典喚鮮變頻雙門冰箱 SJ-NP48B-SL",
+                  "id": "159184",
+                  "price": [],
+                  "discount": [],
+                  "type": "product",
+                  "thumbnail": "/black2026/20261129_1001.jpg",
+                  "subtitle": "20261130~20261206",
+                  "extra": "BLACK FRIDAY 黑色星期五優惠；省下金額6000元；僅限線上購物；圖片標示活動至2026/12/06；活動數量有限，售完為止。"
+                },
+                {
+                  "title": "VILSON 米森 無加糖分離大豆蛋白飲 可可／紅茶／原味 1250公克",
+                  "id": "159497/159496/159495",
+                  "price": [],
+                  "discount": [],
+                  "type": "product",
+                  "thumbnail": "/black2026/20261129_1002.jpg",
+                  "subtitle": "20261130~20261206",
+                  "extra": "BLACK FRIDAY 黑色星期五優惠；省下金額280元；僅限線上購物；圖片標示活動至2026/12/06；活動數量有限，售完為止。"
+                },
+                {
+                  "title": "KIRKLAND SIGNATURE 科克蘭 冷凍養殖帶尾超大生蝦仁 每包908公克 8包入",
+                  "id": "2422551",
+                  "price": [],
+                  "discount": [],
+                  "type": "product",
+                  "thumbnail": "/black2026/20261129_1003.jpg",
+                  "subtitle": "20261130~20261206",
+                  "extra": "BLACK FRIDAY 黑色星期五優惠；省下金額550元；僅限線上購物；圖片標示活動至2026/12/06；活動數量有限，售完為止。"
+                }
+              ]
+            }
+          },
+          {
+            "title": "20261130~20261206",
+            "subtitle": "20261130~20261206",
+            "type": "sub|textonly",
+            "thumbnail": "/black2026/20261129_01.jpg",
+            "extra": {
+              "extra": [
+                {
+                  "title": "ZWILLING 德國雙人 不鏽鋼真空保溫瓶 1公升",
+                  "id": "138421",
+                  "price": [],
+                  "discount": [],
+                  "type": "product",
+                  "thumbnail": "/black2026/20261129_01.jpg",
+                  "subtitle": "20261130~20261206",
+                  "extra": "BLACK FRIDAY 黑色星期五優惠；省下金額140元；活動數量有限，售完為止。"
+                },
+                {
+                  "title": "TATUNG 大同 11人份全不鏽鋼電鍋 TAC-11C-M全配版",
+                  "id": "141936",
+                  "price": [],
+                  "discount": [],
+                  "type": "product",
+                  "thumbnail": "/black2026/20261129_02.jpg",
+                  "subtitle": "20261130~20261206",
+                  "extra": "BLACK FRIDAY 黑色星期五優惠；省下金額420元；活動數量有限，售完為止。"
+                },
+                {
+                  "title": "CRV 安控 通用洩壓裝置瓦斯罐 每罐250公克 12罐入",
+                  "id": "142038",
+                  "price": [],
+                  "discount": [],
+                  "type": "product",
+                  "thumbnail": "/black2026/20261129_03.jpg",
+                  "subtitle": "20261130~20261206",
+                  "extra": "BLACK FRIDAY 黑色星期五優惠；省下金額70元；活動數量有限，售完為止。"
+                },
+                {
+                  "title": "VITAMIX 全營養調理機含隨行杯 ASCENT E310",
+                  "id": "149146",
+                  "price": [],
+                  "discount": [],
+                  "type": "product",
+                  "thumbnail": "/black2026/20261129_04.jpg",
+                  "subtitle": "20261130~20261206",
+                  "extra": "BLACK FRIDAY 黑色星期五優惠；省下金額4400元；活動數量有限，售完為止。"
+                },
+                {
+                  "title": "WHISPER 好自在 熊抱散熱安睡褲 24片入",
+                  "id": "152953",
+                  "price": [],
+                  "discount": [],
+                  "type": "product",
+                  "thumbnail": "/black2026/20261129_05.jpg",
+                  "subtitle": "20261130~20261206",
+                  "extra": "BLACK FRIDAY 黑色星期五優惠；省下金額120元；活動數量有限，售完為止。"
+                },
+                {
+                  "title": "PHILIPS 飛利浦 85吋 MINILED 顯示器 85MLED800",
+                  "id": "153522",
+                  "price": [],
+                  "discount": [],
+                  "type": "product",
+                  "thumbnail": "/black2026/20261129_06.jpg",
+                  "subtitle": "20261130~20261206",
+                  "extra": "BLACK FRIDAY 黑色星期五優惠；省下金額10000元；活動數量有限，售完為止。"
+                },
+                {
+                  "title": "SIMPLY 超濃代謝夜酵素錠 EX 每盒30錠 2盒入",
+                  "id": "153709",
+                  "price": [],
+                  "discount": [],
+                  "type": "product",
+                  "thumbnail": "/black2026/20261129_07.jpg",
+                  "subtitle": "20261130~20261206",
+                  "extra": "BLACK FRIDAY 黑色星期五優惠；省下金額160元；活動數量有限，售完為止。"
+                },
+                {
+                  "title": "MOROCCAN BEAUTY 摩洛哥水感修護護髮素 每瓶430毫升 2瓶入",
+                  "id": "155673",
+                  "price": [],
+                  "discount": [],
+                  "type": "product",
+                  "thumbnail": "/black2026/20261129_08.jpg",
+                  "subtitle": "20261130~20261206",
+                  "extra": "BLACK FRIDAY 黑色星期五優惠；省下金額160元；活動數量有限，售完為止。"
+                },
+                {
+                  "title": "SAMSUNG 43吋移動式智慧聯網螢幕組 S43FM703UC-FOLLOWME",
+                  "id": "159328",
+                  "price": [],
+                  "discount": [],
+                  "type": "product",
+                  "thumbnail": "/black2026/20261129_09.jpg",
+                  "subtitle": "20261130~20261206",
+                  "extra": "BLACK FRIDAY 黑色星期五優惠；省下金額3200元；活動數量有限，售完為止。"
+                },
+                {
+                  "title": "KOBAYASHI 小林製藥 小白兔竹炭握式暖暖包 30入",
+                  "id": "45678",
+                  "price": [],
+                  "discount": [],
+                  "type": "product",
+                  "thumbnail": "/black2026/20261129_10.jpg",
+                  "subtitle": "20261130~20261206",
+                  "extra": "BLACK FRIDAY 黑色星期五優惠；省下金額70元；活動數量有限，售完為止。"
+                },
+                {
+                  "title": "L’OREAL 巴黎萊雅 玻尿酸豐盈洗髮露 每瓶660毫升 2瓶入＋80毫升",
+                  "id": "159913",
+                  "price": [],
+                  "discount": [],
+                  "type": "product",
+                  "thumbnail": "/black2026/20261129_11.jpg",
+                  "subtitle": "20261130~20261206",
+                  "extra": "BLACK FRIDAY 黑色星期五優惠；省下金額200元；活動數量有限，售完為止。"
+                },
+                {
+                  "title": "NEUTROGENA 露得清 肌緻新生A醇精華 30毫升×2入＋5毫升×3入",
+                  "id": "159923",
+                  "price": [],
+                  "discount": [],
+                  "type": "product",
+                  "thumbnail": "/black2026/20261129_12.jpg",
+                  "subtitle": "20261130~20261206",
+                  "extra": "BLACK FRIDAY 黑色星期五優惠；省下金額270元；活動數量有限，售完為止。"
+                },
+                {
+                  "title": "WOKY 哈哈鍋 不沾深煎鍋 含玻璃上蓋及矽膠鍋鏟 28公分",
+                  "id": "160940",
+                  "price": [],
+                  "discount": [],
+                  "type": "product",
+                  "thumbnail": "/black2026/20261129_13.jpg",
+                  "subtitle": "20261130~20261206",
+                  "extra": "BLACK FRIDAY 黑色星期五優惠；省下金額400元；活動數量有限，售完為止。"
+                },
+                {
+                  "title": "WHISPER 好自在 清新淨味液體衛生棉24公分 60片入",
+                  "id": "161389",
+                  "price": [],
+                  "discount": [],
+                  "type": "product",
+                  "thumbnail": "/black2026/20261129_14.jpg",
+                  "subtitle": "20261130~20261206",
+                  "extra": "BLACK FRIDAY 黑色星期五優惠；省下金額210元；活動數量有限，售完為止。"
+                },
+                {
+                  "title": "WHISPER 好自在 清新淨味液體衛生棉27公分 52片入",
+                  "id": "161390",
+                  "price": [],
+                  "discount": [],
+                  "type": "product",
+                  "thumbnail": "/black2026/20261129_15.jpg",
+                  "subtitle": "20261130~20261206",
+                  "extra": "BLACK FRIDAY 黑色星期五優惠；省下金額200元；活動數量有限，售完為止。"
+                },
+                {
+                  "title": "LG 55吋 OLED 顯示器 OLED55B6PTA",
+                  "id": "162871",
+                  "price": [],
+                  "discount": [],
+                  "type": "product",
+                  "thumbnail": "/black2026/20261129_16.jpg",
+                  "subtitle": "20261130~20261206",
+                  "extra": "BLACK FRIDAY 黑色星期五優惠；省下金額10000元；活動數量有限，售完為止。"
+                },
+                {
+                  "title": "ZWILLING 德國雙人 PURE 不鏽鋼雙耳湯鍋含蓋 4件組",
+                  "id": "163028",
+                  "price": [],
+                  "discount": [],
+                  "type": "product",
+                  "thumbnail": "/black2026/20261129_17.jpg",
+                  "subtitle": "20261130~20261206",
+                  "extra": "BLACK FRIDAY 黑色星期五優惠；省下金額800元；活動數量有限，售完為止。"
+                },
+                {
+                  "title": "PHILIPS 飛利浦 全自動義式咖啡機 EP5548",
+                  "id": "163040",
+                  "price": [],
+                  "discount": [],
+                  "type": "product",
+                  "thumbnail": "/black2026/20261129_18.jpg",
+                  "subtitle": "20261130~20261206",
+                  "extra": "BLACK FRIDAY 黑色星期五優惠；省下金額6000元；活動數量有限，售完為止。"
+                },
+                {
+                  "title": "ELECTROLUX 伊萊克斯 60公分獨立式洗碗機 EFF558ISXA",
+                  "id": "164607",
+                  "price": [],
+                  "discount": [],
+                  "type": "product",
+                  "thumbnail": "/black2026/20261129_19.jpg",
+                  "subtitle": "20261130~20261206",
+                  "extra": "BLACK FRIDAY 黑色星期五優惠；省下金額10000元；活動數量有限，售完為止。"
+                },
+                {
+                  "title": "DREAME 追覓 洗地機 H14",
+                  "id": "164627",
+                  "price": [],
+                  "discount": [],
+                  "type": "product",
+                  "thumbnail": "/black2026/20261129_20.jpg",
+                  "subtitle": "20261130~20261206",
+                  "extra": "BLACK FRIDAY 黑色星期五優惠；省下金額1600元；活動數量有限，售完為止。"
+                },
+                {
+                  "title": "FEBREZE 風倍清 織物除菌消臭噴霧 370毫升＋320毫升×4入",
+                  "id": "215928",
+                  "price": [],
+                  "discount": [],
+                  "type": "product",
+                  "thumbnail": "/black2026/20261129_21.jpg",
+                  "subtitle": "20261130~20261206",
+                  "extra": "BLACK FRIDAY 黑色星期五優惠；省下金額114元；活動數量有限，售完為止。"
+                },
+                {
+                  "title": "KEWPIE 焙煎胡麻醬 1公升",
+                  "id": "2536022",
+                  "price": [],
+                  "discount": [],
+                  "type": "product",
+                  "thumbnail": "/black2026/20261129_22.jpg",
+                  "subtitle": "20261130~20261206",
+                  "extra": "BLACK FRIDAY 黑色星期五優惠；省下金額59元；活動數量有限，售完為止。"
+                }
+              ]
+            }
+          },
           {
             "title": "20261129~20261129",
             "subtitle": "20261129~20261129",
