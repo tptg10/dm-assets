@@ -1,5 +1,5 @@
 {
-  "version": "20260426",
+  "version": "20260427",
   "TA_NATIVE": "false",
   "AD2_NATIVE": "true",
   "ADBERT_NATIVE": "true",
@@ -14,6 +14,186 @@
       "extra": {
         "display": "passport",
         "extra": [
+          {
+            "title": "20261201~20261206",
+            "subtitle": "20261201~20261206",
+            "type": "sub|textonly",
+            "thumbnail": "/black2026/20261130_01.jpg",
+            "extra": {
+              "extra": [
+                {
+                  "title": "TCL 272公升直立式無霜冷凍櫃 P272SDS",
+                  "id": "134314",
+                  "price": [],
+                  "discount": [],
+                  "type": "product",
+                  "thumbnail": "/black2026/20261130_01.jpg",
+                  "subtitle": "20261201~20261206",
+                  "extra": "BLACK FRIDAY 黑色星期五優惠；省下金額3300元；活動數量有限，售完為止。"
+                },
+                {
+                  "title": "PHILIPS 飛利浦 SONICARE 充電式智能音波牙刷 HX3665 二握柄／二刷頭",
+                  "id": "153350",
+                  "price": [],
+                  "discount": [],
+                  "type": "product",
+                  "thumbnail": "/black2026/20261130_02.jpg",
+                  "subtitle": "20261201~20261206",
+                  "extra": "BLACK FRIDAY 黑色星期五優惠；省下金額1100元；活動數量有限，售完為止。"
+                },
+                {
+                  "title": "ENERGIZER 勁量 四合一多功能救車電源",
+                  "id": "154389",
+                  "price": [],
+                  "discount": [],
+                  "type": "product",
+                  "thumbnail": "/black2026/20261130_03.jpg",
+                  "subtitle": "20261201~20261206",
+                  "extra": "BLACK FRIDAY 黑色星期五優惠；省下金額760元；活動數量有限，售完為止。"
+                },
+                {
+                  "title": "INBODY 家用型便攜式藍牙體脂計 H20N",
+                  "id": "156953",
+                  "price": [],
+                  "discount": [],
+                  "type": "product",
+                  "thumbnail": "/black2026/20261130_04.jpg",
+                  "subtitle": "20261201~20261206",
+                  "extra": "BLACK FRIDAY 黑色星期五優惠；省下金額1600元；活動數量有限，售完為止。"
+                },
+                {
+                  "title": "WHIRLPOOL 惠而浦 定頻除濕機 12公升 WDEE123HTW",
+                  "id": "158446",
+                  "price": [],
+                  "discount": [],
+                  "type": "product",
+                  "thumbnail": "/black2026/20261130_05.jpg",
+                  "subtitle": "20261201~20261206",
+                  "extra": "BLACK FRIDAY 黑色星期五優惠；省下金額2600元；活動數量有限，售完為止。"
+                },
+                {
+                  "title": "24K黃金琉璃手鍊 商品總重240厘／9克",
+                  "id": "158915",
+                  "price": [],
+                  "discount": [],
+                  "type": "product",
+                  "thumbnail": "/black2026/20261130_06.jpg",
+                  "subtitle": "20261201~20261206",
+                  "extra": "BLACK FRIDAY 黑色星期五優惠；省下金額2600元；活動數量有限，售完為止。"
+                },
+                {
+                  "title": "CATERPILLAR 男刷毛連帽上衣 亞洲尺寸S-XL",
+                  "id": "159414",
+                  "price": [],
+                  "discount": [],
+                  "type": "product",
+                  "thumbnail": "/black2026/20261130_07.jpg",
+                  "subtitle": "20261201~20261206",
+                  "extra": "BLACK FRIDAY 黑色星期五優惠；省下金額150元；活動數量有限，售完為止。；商品實際款式及尺寸以賣場陳列為準。"
+                },
+                {
+                  "title": "澳洲製 精油洗手液 每瓶750毫升 2瓶入",
+                  "id": "160904",
+                  "price": [],
+                  "discount": [],
+                  "type": "product",
+                  "thumbnail": "/black2026/20261130_08.jpg",
+                  "subtitle": "20261201~20261206",
+                  "extra": "BLACK FRIDAY 黑色星期五優惠；省下金額90元；活動數量有限，售完為止。"
+                },
+                {
+                  "title": "QV 神經醯胺保濕霜 每罐500公克 2罐入",
+                  "id": "161399",
+                  "price": [],
+                  "discount": [],
+                  "type": "product",
+                  "thumbnail": "/black2026/20261130_09.jpg",
+                  "subtitle": "20261201~20261206",
+                  "extra": "BLACK FRIDAY 黑色星期五優惠；省下金額230元；活動數量有限，售完為止。"
+                },
+                {
+                  "title": "MON PETIT 貓倍麗 貓罐頭三種口味 每罐80公克 24罐入",
+                  "id": "95452",
+                  "price": [],
+                  "discount": [],
+                  "type": "product",
+                  "thumbnail": "/black2026/20261130_10.jpg",
+                  "subtitle": "20261201~20261206",
+                  "extra": "BLACK FRIDAY 黑色星期五優惠；省下金額150元；活動數量有限，售完為止。"
+                },
+                {
+                  "title": "QUAKER 桂格 高鈣高蛋白飲 核桃牛奶風味 每瓶250毫升 24瓶入",
+                  "id": "162643",
+                  "price": [],
+                  "discount": [],
+                  "type": "product",
+                  "thumbnail": "/black2026/20261130_11.jpg",
+                  "subtitle": "20261201~20261206",
+                  "extra": "BLACK FRIDAY 黑色星期五優惠；省下金額160元；活動數量有限，售完為止。"
+                },
+                {
+                  "title": "ASUS 18吋電競筆記型電腦 FA808PMR-0021A8940HX",
+                  "id": "162980",
+                  "price": [],
+                  "discount": [],
+                  "type": "product",
+                  "thumbnail": "/black2026/20261130_12.jpg",
+                  "subtitle": "20261201~20261206",
+                  "extra": "BLACK FRIDAY 黑色星期五優惠；省下金額16000元；活動數量有限，售完為止。"
+                },
+                {
+                  "title": "SONY PS5 主機遊戲雙手把同捆組",
+                  "id": "164035",
+                  "price": [],
+                  "discount": [],
+                  "type": "product",
+                  "thumbnail": "/black2026/20261130_13.jpg",
+                  "subtitle": "20261201~20261206",
+                  "extra": "BLACK FRIDAY 黑色星期五優惠；省下金額4200元；活動數量有限，售完為止。"
+                },
+                {
+                  "title": "HAIR RECIPE 蘋果生薑強韌修護洗髮露 每瓶530毫升 3瓶入",
+                  "id": "164148",
+                  "price": [],
+                  "discount": [],
+                  "type": "product",
+                  "thumbnail": "/black2026/20261130_14.jpg",
+                  "subtitle": "20261201~20261206",
+                  "extra": "BLACK FRIDAY 黑色星期五優惠；省下金額160元；活動數量有限，售完為止。"
+                },
+                {
+                  "title": "TOMMY HILFIGER 男1/4拉鍊毛衣 亞洲尺寸S-XL",
+                  "id": "2010517",
+                  "price": [],
+                  "discount": [],
+                  "type": "product",
+                  "thumbnail": "/black2026/20261130_15.jpg",
+                  "subtitle": "20261201~20261206",
+                  "extra": "BLACK FRIDAY 黑色星期五優惠；省下金額220元；活動數量有限，售完為止。；商品實際款式及尺寸以賣場陳列為準。"
+                },
+                {
+                  "title": "龍虎石斑下巴 1公斤",
+                  "id": "486794",
+                  "price": [],
+                  "discount": [],
+                  "type": "product",
+                  "thumbnail": "/black2026/20261130_16.jpg",
+                  "subtitle": "20261201~20261206",
+                  "extra": "BLACK FRIDAY 黑色星期五優惠；省下金額80元；活動數量有限，售完為止。；商品實際內容以賣場實物為準。"
+                },
+                {
+                  "title": "KOPIKO 咖啡糖分享組 每包150公克 10包入",
+                  "id": "555551",
+                  "price": [],
+                  "discount": [],
+                  "type": "product",
+                  "thumbnail": "/black2026/20261130_17.jpg",
+                  "subtitle": "20261201~20261206",
+                  "extra": "BLACK FRIDAY 黑色星期五優惠；省下金額60元；活動數量有限，售完為止。"
+                }
+              ]
+            }
+          },
           {
             "title": "線上購物 20261130~20261206",
             "subtitle": "20261130~20261206",
@@ -2070,6 +2250,87 @@
                   "thumbnail": "/black2026/20261122_2003.jpg",
                   "subtitle": "20261123~20261129",
                   "extra": "BLACK FRIDAY 黑色星期五優惠；活動數量有限，售完為止。；商品實際內容以賣場實物為準。"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "title": "普利司通／倍耐力輪胎優惠活動 20261130~20261220",
+      "subtitle": "20261130~20261220",
+      "type": "sub",
+      "thumbnail": "/black2026/20261130_2000.jpg",
+      "extra": {
+        "display": "passport",
+        "extra": [
+          {
+            "title": "20261130~20261220",
+            "subtitle": "20261130~20261220",
+            "type": "sub|textonly",
+            "thumbnail": "/black2026/20261130_2000_01.jpg",
+            "extra": {
+              "extra": [
+                {
+                  "title": "BRIDGESTONE 普利司通 14吋或15吋輪胎 一次購買及安裝四條相同規格",
+                  "id": "",
+                  "price": [],
+                  "discount": [],
+                  "type": "product",
+                  "thumbnail": "/black2026/20261130_2000_01.jpg",
+                  "subtitle": "20261130~20261220",
+                  "extra": "普利司通／倍耐力輪胎優惠活動；購買及安裝四條同品牌同規格輪胎省下金額800元；免費安裝費，每條150元，四條共省600元；需同車一次購買並安裝四條相同規格輪胎；數量以賣場庫存為主。"
+                },
+                {
+                  "title": "BRIDGESTONE 普利司通 16吋或17吋輪胎 一次購買及安裝四條相同規格",
+                  "id": "",
+                  "price": [],
+                  "discount": [],
+                  "type": "product",
+                  "thumbnail": "/black2026/20261130_2000_02.jpg",
+                  "subtitle": "20261130~20261220",
+                  "extra": "普利司通／倍耐力輪胎優惠活動；購買及安裝四條同品牌同規格輪胎省下金額1500元；免費安裝費，每條150元，四條共省600元；需同車一次購買並安裝四條相同規格輪胎；數量以賣場庫存為主。"
+                },
+                {
+                  "title": "BRIDGESTONE 普利司通 18吋以上輪胎 一次購買及安裝四條相同規格",
+                  "id": "",
+                  "price": [],
+                  "discount": [],
+                  "type": "product",
+                  "thumbnail": "/black2026/20261130_2000_03.jpg",
+                  "subtitle": "20261130~20261220",
+                  "extra": "普利司通／倍耐力輪胎優惠活動；購買及安裝四條同品牌同規格輪胎省下金額1900元；免費安裝費，每條150元，四條共省600元；需同車一次購買並安裝四條相同規格輪胎；數量以賣場庫存為主。"
+                },
+                {
+                  "title": "PIRELLI 倍耐力 15吋輪胎 一次購買及安裝四條相同規格",
+                  "id": "",
+                  "price": [],
+                  "discount": [],
+                  "type": "product",
+                  "thumbnail": "/black2026/20261130_2000_04.jpg",
+                  "subtitle": "20261130~20261220",
+                  "extra": "普利司通／倍耐力輪胎優惠活動；購買及安裝四條同品牌同規格輪胎省下金額800元；免費安裝費，每條150元，四條共省600元；需同車一次購買並安裝四條相同規格輪胎；數量以賣場庫存為主。"
+                },
+                {
+                  "title": "PIRELLI 倍耐力 16吋或17吋輪胎 一次購買及安裝四條相同規格",
+                  "id": "",
+                  "price": [],
+                  "discount": [],
+                  "type": "product",
+                  "thumbnail": "/black2026/20261130_2000_05.jpg",
+                  "subtitle": "20261130~20261220",
+                  "extra": "普利司通／倍耐力輪胎優惠活動；購買及安裝四條同品牌同規格輪胎省下金額1500元；免費安裝費，每條150元，四條共省600元；需同車一次購買並安裝四條相同規格輪胎；數量以賣場庫存為主。"
+                },
+                {
+                  "title": "PIRELLI 倍耐力 18吋以上輪胎 一次購買及安裝四條相同規格",
+                  "id": "",
+                  "price": [],
+                  "discount": [],
+                  "type": "product",
+                  "thumbnail": "/black2026/20261130_2000_06.jpg",
+                  "subtitle": "20261130~20261220",
+                  "extra": "普利司通／倍耐力輪胎優惠活動；購買及安裝四條同品牌同規格輪胎省下金額2000元；免費安裝費，每條150元，四條共省600元；需同車一次購買並安裝四條相同規格輪胎；數量以賣場庫存為主。"
                 }
               ]
             }
