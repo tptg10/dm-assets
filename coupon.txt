@@ -1,5 +1,5 @@
 {
-  "version": "20260427",
+  "version": "20260428",
   "TA_NATIVE": "false",
   "AD2_NATIVE": "true",
   "ADBERT_NATIVE": "true",
@@ -465,26 +465,6 @@
             }
           },
           {
-            "title": "20261129~20261129",
-            "subtitle": "20261129~20261129",
-            "type": "sub|textonly",
-            "thumbnail": "/black2026/20261128_1001.jpg",
-            "extra": {
-              "extra": [
-                {
-                  "title": "日本A4和牛 肋眼真空包",
-                  "id": "118480",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261128_1001.jpg",
-                  "subtitle": "20261129~20261129",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；每公斤省下金額600元；本商品為秤重商品，商品實際內容以賣場實物為準。；活動數量有限，售完為止。"
-                }
-              ]
-            }
-          },
-          {
             "title": "20261129~20261206",
             "subtitle": "20261129~20261206",
             "type": "sub|textonly",
@@ -880,26 +860,6 @@
                   "thumbnail": "/black2026/20261127_19.jpg",
                   "subtitle": "20261128~20261206",
                   "extra": "BLACK FRIDAY 黑色星期五優惠；省下金額80元；活動數量有限，售完為止。"
-                }
-              ]
-            }
-          },
-          {
-            "title": "20261127~20261129",
-            "subtitle": "20261127~20261129",
-            "type": "sub|textonly",
-            "thumbnail": "/black2026/20261126_1001.jpg",
-            "extra": {
-              "extra": [
-                {
-                  "title": "產銷履歷椪柑 2.4公斤",
-                  "id": "79533",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261126_1001.jpg",
-                  "subtitle": "20261127~20261129",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；活動數量有限，售完為止。；商品實際內容以賣場實物為準。"
                 }
               ]
             }
