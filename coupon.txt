@@ -1,5 +1,5 @@
 {
-  "version": "20260428",
+  "version": "20260429",
   "TA_NATIVE": "false",
   "AD2_NATIVE": "true",
   "ADBERT_NATIVE": "true",
@@ -14,6 +14,156 @@
       "extra": {
         "display": "passport",
         "extra": [
+          {
+            "title": "20261202~20261202",
+            "subtitle": "20261202~20261202",
+            "type": "sub|textonly",
+            "thumbnail": "/black2026/20261201_1001.jpg",
+            "extra": {
+              "extra": [
+                {
+                  "title": "台灣烏骨雞切塊",
+                  "id": "126920",
+                  "price": [],
+                  "discount": [],
+                  "type": "product",
+                  "thumbnail": "/black2026/20261201_1001.jpg",
+                  "subtitle": "20261202~20261202",
+                  "extra": "BLACK FRIDAY 黑色星期五優惠；每公斤省下金額54元；本商品為秤重商品，商品實際內容以賣場實物為準；活動數量有限，售完為止。"
+                }
+              ]
+            }
+          },
+          {
+            "title": "20261202~20261206",
+            "subtitle": "20261202~20261206",
+            "type": "sub|textonly",
+            "thumbnail": "/black2026/20261201_01.jpg",
+            "extra": {
+              "extra": [
+                {
+                  "title": "SEAGATE 10TB 3.5吋桌上型擴充硬碟 STKP10000400",
+                  "id": "133424",
+                  "price": [],
+                  "discount": [],
+                  "type": "product",
+                  "thumbnail": "/black2026/20261201_01.jpg",
+                  "subtitle": "20261202~20261206",
+                  "extra": "BLACK FRIDAY 黑色星期五優惠；省下金額1500元；活動數量有限，售完為止。"
+                },
+                {
+                  "title": "ELECTROLUX 伊萊克斯 空氣清淨機 PA91-406GY",
+                  "id": "136398",
+                  "price": [],
+                  "discount": [],
+                  "type": "product",
+                  "thumbnail": "/black2026/20261201_02.jpg",
+                  "subtitle": "20261202~20261206",
+                  "extra": "BLACK FRIDAY 黑色星期五優惠；省下金額2670元；活動數量有限，售完為止。"
+                },
+                {
+                  "title": "24K黃金古法天賜鴻福鎖包 商品總重386厘／14.5克",
+                  "id": "159239",
+                  "price": [],
+                  "discount": [],
+                  "type": "product",
+                  "thumbnail": "/black2026/20261201_03.jpg",
+                  "subtitle": "20261202~20261206",
+                  "extra": "BLACK FRIDAY 黑色星期五優惠；省下金額5000元；活動數量有限，售完為止。"
+                },
+                {
+                  "title": "SILCOT 絲花 潤澤化妝棉 每包40片 16包入",
+                  "id": "160826",
+                  "price": [],
+                  "discount": [],
+                  "type": "product",
+                  "thumbnail": "/black2026/20261201_04.jpg",
+                  "subtitle": "20261202~20261206",
+                  "extra": "BLACK FRIDAY 黑色星期五優惠；省下金額150元；活動數量有限，售完為止。"
+                },
+                {
+                  "title": "SONY 75吋 4K顯示器 Y-75XR31TM2",
+                  "id": "163490",
+                  "price": [],
+                  "discount": [],
+                  "type": "product",
+                  "thumbnail": "/black2026/20261201_05.jpg",
+                  "subtitle": "20261202~20261206",
+                  "extra": "BLACK FRIDAY 黑色星期五優惠；省下金額13400元；活動數量有限，售完為止。"
+                },
+                {
+                  "title": "NINJA CRISPI 便攜式氣炸鍋 3.8公升 FN090TWWH",
+                  "id": "164596",
+                  "price": [],
+                  "discount": [],
+                  "type": "product",
+                  "thumbnail": "/black2026/20261201_06.jpg",
+                  "subtitle": "20261202~20261206",
+                  "extra": "BLACK FRIDAY 黑色星期五優惠；省下金額1180元；活動數量有限，售完為止。"
+                },
+                {
+                  "title": "DYSON 戴森 噴射氣流空氣清淨機 HJ10 HUSHJET",
+                  "id": "164647",
+                  "price": [],
+                  "discount": [],
+                  "type": "product",
+                  "thumbnail": "/black2026/20261201_07.jpg",
+                  "subtitle": "20261202~20261206",
+                  "extra": "BLACK FRIDAY 黑色星期五優惠；省下金額1700元；活動數量有限，售完為止。"
+                },
+                {
+                  "title": "空運新鮮大西洋鮭魚",
+                  "id": "185133",
+                  "price": [],
+                  "discount": [],
+                  "type": "product",
+                  "thumbnail": "/black2026/20261201_08.jpg",
+                  "subtitle": "20261202~20261206",
+                  "extra": "BLACK FRIDAY 黑色星期五優惠；每公斤專案活動售價579元；本商品為秤重商品，商品實際內容以賣場實物為準；活動數量有限，售完為止。"
+                },
+                {
+                  "title": "PGI 名廚美饌 港式蘿蔔糕 每包1.2公斤 2包入",
+                  "id": "97117",
+                  "price": [],
+                  "discount": [],
+                  "type": "product",
+                  "thumbnail": "/black2026/20261201_09.jpg",
+                  "subtitle": "20261202~20261206",
+                  "extra": "BLACK FRIDAY 黑色星期五優惠；省下金額70元；活動數量有限，售完為止。"
+                },
+                {
+                  "title": "CALVIN KLEIN 男棉質彈性內褲 四入組 美國尺寸S-XL",
+                  "id": "2376000-3",
+                  "price": [],
+                  "discount": [],
+                  "type": "product",
+                  "thumbnail": "/black2026/20261201_10.jpg",
+                  "subtitle": "20261202~20261206",
+                  "extra": "BLACK FRIDAY 黑色星期五優惠；省下金額190元；商品實際款式及尺寸以賣場陳列為準；活動數量有限，售完為止。"
+                },
+                {
+                  "title": "COLGATE 高露潔 超濃密軟毛牙刷 8入",
+                  "id": "325168",
+                  "price": [],
+                  "discount": [],
+                  "type": "product",
+                  "thumbnail": "/black2026/20261201_11.jpg",
+                  "subtitle": "20261202~20261206",
+                  "extra": "BLACK FRIDAY 黑色星期五優惠；省下金額100元；活動數量有限，售完為止。"
+                },
+                {
+                  "title": "FREY 綜合瑞士巧克力球旋轉木馬音樂盒 380公克",
+                  "id": "772027",
+                  "price": [],
+                  "discount": [],
+                  "type": "product",
+                  "thumbnail": "/black2026/20261201_12.jpg",
+                  "subtitle": "20261202~20261206",
+                  "extra": "BLACK FRIDAY 黑色星期五優惠；省下金額100元；活動數量有限，售完為止。"
+                }
+              ]
+            }
+          },
           {
             "title": "20261201~20261206",
             "subtitle": "20261201~20261206",
