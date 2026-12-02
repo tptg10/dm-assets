@@ -1,5 +1,5 @@
 {
-  "version": "20260429",
+  "version": "20260430",
   "TA_NATIVE": "false",
   "AD2_NATIVE": "true",
   "ADBERT_NATIVE": "true",
@@ -14,6 +14,116 @@
       "extra": {
         "display": "passport",
         "extra": [
+          {
+            "title": "20261203~20261203",
+            "subtitle": "20261203~20261203",
+            "type": "sub|textonly",
+            "thumbnail": "/black2026/20261202_1001.jpg",
+            "extra": {
+              "extra": [
+                {
+                  "title": "澳洲羊梅花火鍋片",
+                  "id": "80253",
+                  "price": [],
+                  "discount": [],
+                  "type": "product",
+                  "thumbnail": "/black2026/20261202_1001.jpg",
+                  "subtitle": "20261203~20261203",
+                  "extra": "BLACK FRIDAY 黑色星期五優惠；每公斤省下金額170元；本商品為秤重商品，商品實際內容以賣場實物為準；活動數量有限，售完為止。"
+                }
+              ]
+            }
+          },
+          {
+            "title": "20261203~20261206",
+            "subtitle": "20261203~20261206",
+            "type": "sub|textonly",
+            "thumbnail": "/black2026/20261202_01.jpg",
+            "extra": {
+              "extra": [
+                {
+                  "title": "HONG YU 宏裕行 冷凍花枝蝦排 每包500公克 2包入",
+                  "id": "128592",
+                  "price": [],
+                  "discount": [],
+                  "type": "product",
+                  "thumbnail": "/black2026/20261202_01.jpg",
+                  "subtitle": "20261203~20261206",
+                  "extra": "BLACK FRIDAY 黑色星期五優惠；省下金額114元；活動數量有限，售完為止。"
+                },
+                {
+                  "title": "CHATEAU SOCIANDO MALLET 法國波爾多紅葡萄酒 2022年 750毫升",
+                  "id": "141859",
+                  "price": [],
+                  "discount": [],
+                  "type": "product",
+                  "thumbnail": "/black2026/20261202_02.jpg",
+                  "subtitle": "20261203~20261206",
+                  "extra": "BLACK FRIDAY 黑色星期五優惠；省下金額310元；禁止酒駕，未滿十八歲禁止飲酒；活動數量有限，售完為止。"
+                },
+                {
+                  "title": "WEILIH 維力 香菜牛肉風味麵 每包110公克 12包入",
+                  "id": "157231",
+                  "price": [],
+                  "discount": [],
+                  "type": "product",
+                  "thumbnail": "/black2026/20261202_03.jpg",
+                  "subtitle": "20261203~20261206",
+                  "extra": "BLACK FRIDAY 黑色星期五優惠；省下金額70元；活動數量有限，售完為止。"
+                },
+                {
+                  "title": "SENNARIDO 千成堂 柚子杏仁果 208公克",
+                  "id": "162022",
+                  "price": [],
+                  "discount": [],
+                  "type": "product",
+                  "thumbnail": "/black2026/20261202_04.jpg",
+                  "subtitle": "20261203~20261206",
+                  "extra": "BLACK FRIDAY 黑色星期五優惠；省下金額54元；活動數量有限，售完為止。"
+                },
+                {
+                  "title": "HOTEL GRAND 萊賽爾雙人桑蠶絲四季被 尺寸約180×210公分",
+                  "id": "163106",
+                  "price": [],
+                  "discount": [],
+                  "type": "product",
+                  "thumbnail": "/black2026/20261202_05.jpg",
+                  "subtitle": "20261203~20261206",
+                  "extra": "BLACK FRIDAY 黑色星期五優惠；省下金額600元；商品實際款式及尺寸以賣場陳列為準；活動數量有限，售完為止。"
+                },
+                {
+                  "title": "SENKA 專科 超微米潔顏乳 每條150公克 4條入",
+                  "id": "163544",
+                  "price": [],
+                  "discount": [],
+                  "type": "product",
+                  "thumbnail": "/black2026/20261202_06.jpg",
+                  "subtitle": "20261203~20261206",
+                  "extra": "BLACK FRIDAY 黑色星期五優惠；省下金額80元；活動數量有限，售完為止。"
+                },
+                {
+                  "title": "F-SEASONS 54吋極致撥水特大自動折傘 160公克",
+                  "id": "164046",
+                  "price": [],
+                  "discount": [],
+                  "type": "product",
+                  "thumbnail": "/black2026/20261202_07.jpg",
+                  "subtitle": "20261203~20261206",
+                  "extra": "BLACK FRIDAY 黑色星期五優惠；省下金額100元；活動數量有限，售完為止。"
+                },
+                {
+                  "title": "SAPUTO 乾酪條 48條入 共1.36公斤",
+                  "id": "7068950",
+                  "price": [],
+                  "discount": [],
+                  "type": "product",
+                  "thumbnail": "/black2026/20261202_08.jpg",
+                  "subtitle": "20261203~20261206",
+                  "extra": "BLACK FRIDAY 黑色星期五優惠；省下金額80元；活動數量有限，售完為止。"
+                }
+              ]
+            }
+          },
           {
             "title": "20261202~20261202",
             "subtitle": "20261202~20261202",
