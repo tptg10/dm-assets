@@ -1,5 +1,5 @@
 {
-  "version": "20260430",
+  "version": "20260431",
   "TA_NATIVE": "false",
   "AD2_NATIVE": "true",
   "ADBERT_NATIVE": "true",
@@ -120,26 +120,6 @@
                   "thumbnail": "/black2026/20261202_08.jpg",
                   "subtitle": "20261203~20261206",
                   "extra": "BLACK FRIDAY 黑色星期五優惠；省下金額80元；活動數量有限，售完為止。"
-                }
-              ]
-            }
-          },
-          {
-            "title": "20261202~20261202",
-            "subtitle": "20261202~20261202",
-            "type": "sub|textonly",
-            "thumbnail": "/black2026/20261201_1001.jpg",
-            "extra": {
-              "extra": [
-                {
-                  "title": "台灣烏骨雞切塊",
-                  "id": "126920",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261201_1001.jpg",
-                  "subtitle": "20261202~20261202",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；每公斤省下金額54元；本商品為秤重商品，商品實際內容以賣場實物為準；活動數量有限，售完為止。"
                 }
               ]
             }
