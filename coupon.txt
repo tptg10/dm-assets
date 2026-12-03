@@ -1,5 +1,5 @@
 {
-  "version": "20260431",
+  "version": "20260501",
   "TA_NATIVE": "false",
   "AD2_NATIVE": "true",
   "ADBERT_NATIVE": "true",
@@ -14,6 +14,136 @@
       "extra": {
         "display": "passport",
         "extra": [
+          {
+            "title": "20261204~20261204",
+            "subtitle": "20261204~20261204",
+            "type": "sub|textonly",
+            "thumbnail": "/black2026/20261203_1001.jpg",
+            "extra": {
+              "extra": [
+                {
+                  "title": "台灣冷凍豬五花火鍋片",
+                  "id": "193901",
+                  "price": [],
+                  "discount": [],
+                  "type": "product",
+                  "thumbnail": "/black2026/20261203_1001.jpg",
+                  "subtitle": "20261204~20261204",
+                  "extra": "BLACK FRIDAY 黑色星期五優惠；每公斤省下金額86元；本商品為秤重商品，商品實際內容以賣場實物為準；活動數量有限，售完為止。"
+                }
+              ]
+            }
+          },
+          {
+            "title": "20261204~20261205",
+            "subtitle": "20261204~20261205",
+            "type": "sub|textonly",
+            "thumbnail": "/black2026/20261203_2001.jpg",
+            "extra": {
+              "extra": [
+                {
+                  "title": "美國馬鈴薯 4.5公斤",
+                  "id": "11893",
+                  "price": [],
+                  "discount": [],
+                  "type": "product",
+                  "thumbnail": "/black2026/20261203_2001.jpg",
+                  "subtitle": "20261204~20261205",
+                  "extra": "BLACK FRIDAY 黑色星期五優惠；省下金額40元；商品實際內容以賣場實物為準；活動數量有限，售完為止。"
+                }
+              ]
+            }
+          },
+          {
+            "title": "20261204~20261206",
+            "subtitle": "20261204~20261206",
+            "type": "sub|textonly",
+            "thumbnail": "/black2026/20261203_01.jpg",
+            "extra": {
+              "extra": [
+                {
+                  "title": "美國頂級牛梅花薄切",
+                  "id": "126316",
+                  "price": [],
+                  "discount": [],
+                  "type": "product",
+                  "thumbnail": "/black2026/20261203_01.jpg",
+                  "subtitle": "20261204~20261206",
+                  "extra": "BLACK FRIDAY 黑色星期五優惠；每公斤省下金額164元；本商品為秤重商品，商品實際內容以賣場實物為準；活動數量有限，售完為止。"
+                },
+                {
+                  "title": "LET-GREEN 立得清 75%酒精擦濕巾 每包12抽 36包入",
+                  "id": "154316",
+                  "price": [],
+                  "discount": [],
+                  "type": "product",
+                  "thumbnail": "/black2026/20261203_02.jpg",
+                  "subtitle": "20261204~20261206",
+                  "extra": "BLACK FRIDAY 黑色星期五優惠；省下金額86元；活動數量有限，售完為止。"
+                },
+                {
+                  "title": "MADAMA OLIVA 醃漬綠橄欖 700公克",
+                  "id": "154954",
+                  "price": [],
+                  "discount": [],
+                  "type": "product",
+                  "thumbnail": "/black2026/20261203_03.jpg",
+                  "subtitle": "20261204~20261206",
+                  "extra": "BLACK FRIDAY 黑色星期五優惠；省下金額90元；活動數量有限，售完為止。"
+                },
+                {
+                  "title": "24K結婚套組 1015厘／38.0625克",
+                  "id": "155521",
+                  "price": [],
+                  "discount": [],
+                  "type": "product",
+                  "thumbnail": "/black2026/20261203_04.jpg",
+                  "subtitle": "20261204~20261206",
+                  "extra": "BLACK FRIDAY 黑色星期五優惠；省下金額10000元；活動數量有限，售完為止。"
+                },
+                {
+                  "title": "ARITA 有田製菓 海苔小卷 每包30公克 20包入",
+                  "id": "156777",
+                  "price": [],
+                  "discount": [],
+                  "type": "product",
+                  "thumbnail": "/black2026/20261203_05.jpg",
+                  "subtitle": "20261204~20261206",
+                  "extra": "BLACK FRIDAY 黑色星期五優惠；省下金額80元；活動數量有限，售完為止。"
+                },
+                {
+                  "title": "冷藏香酥里肌豬排",
+                  "id": "162358",
+                  "price": [],
+                  "discount": [],
+                  "type": "product",
+                  "thumbnail": "/black2026/20261203_06.jpg",
+                  "subtitle": "20261204~20261206",
+                  "extra": "BLACK FRIDAY 黑色星期五優惠；每公斤省下金額80元；本商品為秤重商品，商品實際內容以賣場實物為準；活動數量有限，售完為止。"
+                },
+                {
+                  "title": "DYSON 戴森 二合一吹風直髮器 HT01",
+                  "id": "164651",
+                  "price": [],
+                  "discount": [],
+                  "type": "product",
+                  "thumbnail": "/black2026/20261203_07.jpg",
+                  "subtitle": "20261204~20261206",
+                  "extra": "BLACK FRIDAY 黑色星期五優惠；省下金額1000元；活動數量有限，售完為止。"
+                },
+                {
+                  "title": "藤椒風味雞翅",
+                  "id": "165936",
+                  "price": [],
+                  "discount": [],
+                  "type": "product",
+                  "thumbnail": "/black2026/20261203_08.jpg",
+                  "subtitle": "20261204~20261206",
+                  "extra": "BLACK FRIDAY 黑色星期五優惠；每公斤省下金額40元；本商品為秤重商品，商品實際內容以賣場實物為準；活動數量有限，售完為止。"
+                }
+              ]
+            }
+          },
           {
             "title": "20261203~20261203",
             "subtitle": "20261203~20261203",
