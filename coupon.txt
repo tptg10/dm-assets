@@ -1,5 +1,5 @@
 {
-  "version": "20260501",
+  "version": "20260503",
   "TA_NATIVE": "false",
   "AD2_NATIVE": "true",
   "ADBERT_NATIVE": "true",
@@ -7,2579 +7,643 @@
   "prefix": "https://dm-assets.pages.dev",
   "extra": [
     {
-      "title": "BLACK FRIDAY 黑色星期五優惠 20261123~20261206",
-      "subtitle": "20261123~20261206",
+      "title": "新高雄店、北投店、嘉義店優惠 20261207~20261220",
+      "subtitle": "20261207~20261220",
       "type": "sub",
-      "thumbnail": "/black2026/black2026.jpg",
+      "thumbnail": "/2026/20261207_1000.jpg",
       "extra": {
         "display": "passport",
         "extra": [
           {
-            "title": "20261204~20261204",
-            "subtitle": "20261204~20261204",
+            "title": "20261207~20261220",
+            "subtitle": "20261207~20261220",
             "type": "sub|textonly",
-            "thumbnail": "/black2026/20261203_1001.jpg",
+            "thumbnail": "/2026/20261207_1000.jpg",
             "extra": {
               "extra": [
                 {
-                  "title": "台灣冷凍豬五花火鍋片",
-                  "id": "193901",
-                  "price": [],
-                  "discount": [],
+                  "title": "PEPSI 百事可樂 無糖生可樂易開罐 每罐330毫升 24罐入",
+                  "id": "159778",
+                  "price": [
+                    289
+                  ],
+                  "discount": [
+                    60
+                  ],
                   "type": "product",
-                  "thumbnail": "/black2026/20261203_1001.jpg",
-                  "subtitle": "20261204~20261204",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；每公斤省下金額86元；本商品為秤重商品，商品實際內容以賣場實物為準；活動數量有限，售完為止。"
+                  "thumbnail": "/2026/20261207_1000_01.jpg",
+                  "subtitle": "20261207~20261220",
+                  "extra": "活動期間 20261207~20261220；新高雄店、北投店、嘉義店限定；活動數量有限，售完為止。"
+                },
+                {
+                  "title": "減糖糙米奶 250毫升×24瓶",
+                  "id": "157266",
+                  "price": [
+                    219
+                  ],
+                  "discount": [
+                    44
+                  ],
+                  "type": "product",
+                  "thumbnail": "/2026/20261207_1000_02.jpg",
+                  "subtitle": "20261207~20261220",
+                  "extra": "I-MEI 義美；活動期間 20261207~20261220；活動數量有限，售完為止。"
+                },
+                {
+                  "title": "珍珠芭樂乾 600公克",
+                  "id": "224706",
+                  "price": [
+                    419
+                  ],
+                  "discount": [
+                    84
+                  ],
+                  "type": "product",
+                  "thumbnail": "/2026/20261207_1000_03.jpg",
+                  "subtitle": "20261207~20261220",
+                  "extra": "FRUITY FRESH；活動期間 20261207~20261220；活動數量有限，售完為止。"
+                },
+                {
+                  "title": "起士小金魚香脆餅 28公克×27包",
+                  "id": "3013100",
+                  "price": [
+                    349
+                  ],
+                  "discount": [
+                    70
+                  ],
+                  "type": "product",
+                  "thumbnail": "/2026/20261207_1000_04.jpg",
+                  "subtitle": "20261207~20261220",
+                  "extra": "PEPPERIDGE FARM；活動期間 20261207~20261220；活動數量有限，售完為止。"
+                },
+                {
+                  "title": "冷藏梅干扣肉 1公斤",
+                  "id": "71677",
+                  "price": [
+                    499
+                  ],
+                  "discount": [
+                    100
+                  ],
+                  "type": "product",
+                  "thumbnail": "/2026/20261207_1000_05.jpg",
+                  "subtitle": "20261207~20261220",
+                  "extra": "T-HAM 台畜；活動期間 20261207~20261220；活動數量有限，售完為止。"
+                },
+                {
+                  "title": "冷凍薑母鴨 1.2公斤×2包",
+                  "id": "273698",
+                  "price": [
+                    499
+                  ],
+                  "discount": [
+                    100
+                  ],
+                  "type": "product",
+                  "thumbnail": "/2026/20261207_1000_06.jpg",
+                  "subtitle": "20261207~20261220",
+                  "extra": "YUAN JIN CHUANG 元進莊；活動期間 20261207~20261220；活動數量有限，售完為止。"
+                },
+                {
+                  "title": "超大熟蝦盤佐雞尾酒醬",
+                  "id": "148866",
+                  "price": [
+                    819
+                  ],
+                  "discount": [
+                    160
+                  ],
+                  "type": "product",
+                  "thumbnail": "/2026/20261207_1000_07.jpg",
+                  "subtitle": "20261207~20261220",
+                  "extra": "KIRKLAND SIGNATURE 科克蘭；每公斤計價；活動期間 20261207~20261220；活動數量有限，售完為止。"
+                },
+                {
+                  "title": "白葡萄酒 500毫升",
+                  "id": "72532",
+                  "price": [
+                    479
+                  ],
+                  "discount": [
+                    100
+                  ],
+                  "type": "product",
+                  "thumbnail": "/2026/20261207_1000_08.jpg",
+                  "subtitle": "20261207~20261220",
+                  "extra": "CASAS PATRONALES；禁止酒駕，未滿十八歲禁止飲酒；活動期間 20261207~20261220；活動數量有限，售完為止。"
+                },
+                {
+                  "title": "女羽絨連帽外套 美國尺寸S-XL",
+                  "id": "2010446",
+                  "price": [
+                    999
+                  ],
+                  "discount": [
+                    200
+                  ],
+                  "type": "product",
+                  "thumbnail": "/2026/20261207_1000_09.jpg",
+                  "subtitle": "20261207~20261220",
+                  "extra": "BRUSH FINCH；顏色及尺寸以賣場陳列為準；活動期間 20261207~20261220；活動數量有限，售完為止。"
+                },
+                {
+                  "title": "男 POLARTEC 刷毛外套 亞洲尺寸S-XL",
+                  "id": "8524374",
+                  "price": [
+                    1099
+                  ],
+                  "discount": [
+                    250
+                  ],
+                  "type": "product",
+                  "thumbnail": "/2026/20261207_1000_10.jpg",
+                  "subtitle": "20261207~20261220",
+                  "extra": "BRUSH FINCH；顏色及尺寸以賣場陳列為準；活動期間 20261207~20261220；活動數量有限，售完為止。"
+                },
+                {
+                  "title": "減蟻隊 12錠×2盒",
+                  "id": "11348",
+                  "price": [
+                    349
+                  ],
+                  "discount": [
+                    70
+                  ],
+                  "type": "product",
+                  "thumbnail": "/2026/20261207_1000_11.jpg",
+                  "subtitle": "20261207~20261220",
+                  "extra": "COMBAT 威滅；殺蟲餌劑，依商品標示使用；活動期間 20261207~20261220；活動數量有限，售完為止。"
+                },
+                {
+                  "title": "超級1000 5W-30 合成科技機油 1公升×12瓶",
+                  "id": "155596",
+                  "price": [
+                    1969
+                  ],
+                  "discount": [
+                    420
+                  ],
+                  "type": "product",
+                  "thumbnail": "/2026/20261207_1000_12.jpg",
+                  "subtitle": "20261207~20261220",
+                  "extra": "MOBIL 美孚；活動期間 20261207~20261220；活動數量有限，售完為止。"
+                },
+                {
+                  "title": "膠原蛋白生物素錠 390錠",
+                  "id": "554059",
+                  "price": [
+                    999
+                  ],
+                  "discount": [
+                    200
+                  ],
+                  "type": "product",
+                  "thumbnail": "/2026/20261207_1000_13.jpg",
+                  "subtitle": "20261207~20261220",
+                  "extra": "YOUTHEORY；活動期間 20261207~20261220；活動數量有限，售完為止。"
+                },
+                {
+                  "title": "瑪卡750毫克膠囊 180錠",
+                  "id": "225605",
+                  "price": [
+                    699
+                  ],
+                  "discount": [
+                    140
+                  ],
+                  "type": "product",
+                  "thumbnail": "/2026/20261207_1000_14.jpg",
+                  "subtitle": "20261207~20261220",
+                  "extra": "TRUNATURE；活動期間 20261207~20261220；活動數量有限，售完為止。"
                 }
               ]
             }
-          },
+          }
+        ]
+      }
+    },
+    {
+      "title": "新高雄店、北投店、嘉義店優惠 20261221~20270117",
+      "subtitle": "20261221~20270117",
+      "type": "sub",
+      "thumbnail": "/2026/20261221_1000.jpg",
+      "extra": {
+        "display": "passport",
+        "extra": [
           {
-            "title": "20261204~20261205",
-            "subtitle": "20261204~20261205",
+            "title": "20261221~20270117",
+            "subtitle": "20261221~20270117",
             "type": "sub|textonly",
-            "thumbnail": "/black2026/20261203_2001.jpg",
+            "thumbnail": "/2026/20261221_1000.jpg",
             "extra": {
               "extra": [
                 {
-                  "title": "美國馬鈴薯 4.5公斤",
-                  "id": "11893",
-                  "price": [],
+                  "title": "KING PHO 王麵 杯裝河粉分享組 每杯61公克 12杯入",
+                  "id": "152041",
+                  "price": [
+                    269
+                  ],
+                  "discount": [
+                    54
+                  ],
+                  "type": "product",
+                  "thumbnail": "/2026/20261221_1000_01.jpg",
+                  "subtitle": "20261221~20270117",
+                  "extra": "活動期間 20261221~20270117；新高雄店、北投店、嘉義店限定；活動數量有限，售完為止。"
+                },
+                {
+                  "title": "珠貝鱸魚粥 每包400公克×6包",
+                  "id": "238305",
+                  "price": [
+                    479
+                  ],
+                  "discount": [
+                    100
+                  ],
+                  "type": "product",
+                  "thumbnail": "/2026/20261221_1000_02.jpg",
+                  "subtitle": "20261221~20270117",
+                  "extra": "粥易；活動期間 20261221~20270117；活動數量有限，售完為止。"
+                },
+                {
+                  "title": "杏仁海苔天婦羅點心包 每包25公克×20包",
+                  "id": "888688",
+                  "price": [
+                    349
+                  ],
+                  "discount": [
+                    70
+                  ],
+                  "type": "product",
+                  "thumbnail": "/2026/20261221_1000_03.jpg",
+                  "subtitle": "20261221~20270117",
+                  "extra": "TRYGOODZ；活動期間 20261221~20270117；活動數量有限，售完為止。"
+                },
+                {
+                  "title": "鎂日補給鎂30鹼性水 800毫升×20瓶",
+                  "id": "160757",
+                  "price": [
+                    279
+                  ],
+                  "discount": [
+                    60
+                  ],
+                  "type": "product",
+                  "thumbnail": "/2026/20261221_1000_04.jpg",
+                  "subtitle": "20261221~20270117",
+                  "extra": "YES 悅氏；活動期間 20261221~20270117；活動數量有限，售完為止。"
+                },
+                {
+                  "title": "低溫烹飪鴨胸佐橙醬 每包180公克×2包",
+                  "id": "127140",
+                  "price": [
+                    365
+                  ],
+                  "discount": [
+                    76
+                  ],
+                  "type": "product",
+                  "thumbnail": "/2026/20261221_1000_05.jpg",
+                  "subtitle": "20261221~20270117",
+                  "extra": "YUAN JIN CHUANG 元進莊；活動期間 20261221~20270117；活動數量有限，售完為止。"
+                },
+                {
+                  "title": "美國乾酪獨立包裝 共1.36公斤",
+                  "id": "32724",
+                  "price": [
+                    339
+                  ],
+                  "discount": [
+                    70
+                  ],
+                  "type": "product",
+                  "thumbnail": "/2026/20261221_1000_06.jpg",
+                  "subtitle": "20261221~20270117",
+                  "extra": "AMERICAN HERITAGE SINGLES CHEESE；活動期間 20261221~20270117；活動數量有限，售完為止。"
+                },
+                {
+                  "title": "成貓潔牙餅 鮭魚風味 每包15公克×6包",
+                  "id": "160083",
+                  "price": [
+                    499
+                  ],
+                  "discount": [
+                    100
+                  ],
+                  "type": "product",
+                  "thumbnail": "/2026/20261221_1000_07.jpg",
+                  "subtitle": "20261221~20270117",
+                  "extra": "DENTALIFE；活動期間 20261221~20270117；活動數量有限，售完為止。"
+                },
+                {
+                  "title": "美國牛奶洋蔥 2.2公斤",
+                  "id": "382832",
+                  "price": [
+                    225
+                  ],
+                  "discount": [
+                    45
+                  ],
+                  "type": "product",
+                  "thumbnail": "/2026/20261221_1000_08.jpg",
+                  "subtitle": "20261221~20270117",
+                  "extra": "US WHITE ONION；依秤重及賣場標示為準；活動期間 20261221~20270117；活動數量有限，售完為止。"
+                },
+                {
+                  "title": "日本製圓形餐盤 直徑21公分×4件",
+                  "id": "176726",
+                  "price": [
+                    529
+                  ],
+                  "discount": [
+                    130
+                  ],
+                  "type": "product",
+                  "thumbnail": "/2026/20261221_1000_09.jpg",
+                  "subtitle": "20261221~20270117",
+                  "extra": "MOOMIN；款式以賣場為準；活動期間 20261221~20270117；活動數量有限，售完為止。"
+                },
+                {
+                  "title": "支撐舒眠枕 70×43公分",
+                  "id": "539045",
+                  "price": [
+                    985
+                  ],
+                  "discount": [
+                    206
+                  ],
+                  "type": "product",
+                  "thumbnail": "/2026/20261221_1000_10.jpg",
+                  "subtitle": "20261221~20270117",
+                  "extra": "NISHIKAWA；尺寸款式以賣場為準；活動期間 20261221~20270117；活動數量有限，售完為止。"
+                },
+                {
+                  "title": "金強效錠 90錠×2瓶",
+                  "id": "160762",
+                  "price": [
+                    1799
+                  ],
                   "discount": [],
                   "type": "product",
-                  "thumbnail": "/black2026/20261203_2001.jpg",
-                  "subtitle": "20261204~20261205",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；省下金額40元；商品實際內容以賣場實物為準；活動數量有限，售完為止。"
+                  "thumbnail": "/2026/20261221_1000_11.jpg",
+                  "subtitle": "20261221~20270117",
+                  "extra": "ALINAMIN 合利他命；專案活動售價1799元，圖片未列折扣金額；活動期間 20261221~20270117；活動數量有限，售完為止。"
+                },
+                {
+                  "title": "負重訓練背心 5.45公斤",
+                  "id": "2055024",
+                  "price": [
+                    999
+                  ],
+                  "discount": [
+                    200
+                  ],
+                  "type": "product",
+                  "thumbnail": "/2026/20261221_1000_12.jpg",
+                  "subtitle": "20261221~20270117",
+                  "extra": "ADIDAS；活動期間 20261221~20270117；活動數量有限，售完為止。"
+                },
+                {
+                  "title": "消毒藥水 1000毫升×3瓶",
+                  "id": "142622",
+                  "price": [
+                    534
+                  ],
+                  "discount": [],
+                  "type": "product",
+                  "thumbnail": "/2026/20261221_1000_13.jpg",
+                  "subtitle": "20261221~20270117",
+                  "extra": "SAVLON 沙威隆；專案活動售價534元，圖片未列折扣金額；活動期間 20261221~20270117；活動數量有限，售完為止。"
+                },
+                {
+                  "title": "特選卡本內紅葡萄酒 750毫升",
+                  "id": "156885",
+                  "price": [
+                    479
+                  ],
+                  "discount": [
+                    100
+                  ],
+                  "type": "product",
+                  "thumbnail": "/2026/20261221_1000_14.jpg",
+                  "subtitle": "20261221~20270117",
+                  "extra": "CONO SUR；禁止酒駕，未滿十八歲禁止飲酒；活動期間 20261221~20270117；活動數量有限，售完為止。"
                 }
               ]
             }
-          },
+          }
+        ]
+      }
+    },
+    {
+      "title": "新高雄店、北投店、嘉義店優惠 20270118~20270214",
+      "subtitle": "20270118~20270214",
+      "type": "sub",
+      "thumbnail": "/2026/20270108_1000.jpg",
+      "extra": {
+        "display": "passport",
+        "extra": [
           {
-            "title": "20261204~20261206",
-            "subtitle": "20261204~20261206",
+            "title": "20270118~20270214",
+            "subtitle": "20270118~20270214",
             "type": "sub|textonly",
-            "thumbnail": "/black2026/20261203_01.jpg",
+            "thumbnail": "/2026/20270108_1000.jpg",
             "extra": {
               "extra": [
                 {
-                  "title": "美國頂級牛梅花薄切",
-                  "id": "126316",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261203_01.jpg",
-                  "subtitle": "20261204~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；每公斤省下金額164元；本商品為秤重商品，商品實際內容以賣場實物為準；活動數量有限，售完為止。"
-                },
-                {
-                  "title": "LET-GREEN 立得清 75%酒精擦濕巾 每包12抽 36包入",
-                  "id": "154316",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261203_02.jpg",
-                  "subtitle": "20261204~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；省下金額86元；活動數量有限，售完為止。"
-                },
-                {
-                  "title": "MADAMA OLIVA 醃漬綠橄欖 700公克",
-                  "id": "154954",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261203_03.jpg",
-                  "subtitle": "20261204~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；省下金額90元；活動數量有限，售完為止。"
-                },
-                {
-                  "title": "24K結婚套組 1015厘／38.0625克",
-                  "id": "155521",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261203_04.jpg",
-                  "subtitle": "20261204~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；省下金額10000元；活動數量有限，售完為止。"
-                },
-                {
-                  "title": "ARITA 有田製菓 海苔小卷 每包30公克 20包入",
-                  "id": "156777",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261203_05.jpg",
-                  "subtitle": "20261204~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；省下金額80元；活動數量有限，售完為止。"
-                },
-                {
-                  "title": "冷藏香酥里肌豬排",
-                  "id": "162358",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261203_06.jpg",
-                  "subtitle": "20261204~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；每公斤省下金額80元；本商品為秤重商品，商品實際內容以賣場實物為準；活動數量有限，售完為止。"
-                },
-                {
-                  "title": "DYSON 戴森 二合一吹風直髮器 HT01",
-                  "id": "164651",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261203_07.jpg",
-                  "subtitle": "20261204~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；省下金額1000元；活動數量有限，售完為止。"
-                },
-                {
-                  "title": "藤椒風味雞翅",
-                  "id": "165936",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261203_08.jpg",
-                  "subtitle": "20261204~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；每公斤省下金額40元；本商品為秤重商品，商品實際內容以賣場實物為準；活動數量有限，售完為止。"
-                }
-              ]
-            }
-          },
-          {
-            "title": "20261203~20261203",
-            "subtitle": "20261203~20261203",
-            "type": "sub|textonly",
-            "thumbnail": "/black2026/20261202_1001.jpg",
-            "extra": {
-              "extra": [
-                {
-                  "title": "澳洲羊梅花火鍋片",
-                  "id": "80253",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261202_1001.jpg",
-                  "subtitle": "20261203~20261203",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；每公斤省下金額170元；本商品為秤重商品，商品實際內容以賣場實物為準；活動數量有限，售完為止。"
-                }
-              ]
-            }
-          },
-          {
-            "title": "20261203~20261206",
-            "subtitle": "20261203~20261206",
-            "type": "sub|textonly",
-            "thumbnail": "/black2026/20261202_01.jpg",
-            "extra": {
-              "extra": [
-                {
-                  "title": "HONG YU 宏裕行 冷凍花枝蝦排 每包500公克 2包入",
-                  "id": "128592",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261202_01.jpg",
-                  "subtitle": "20261203~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；省下金額114元；活動數量有限，售完為止。"
-                },
-                {
-                  "title": "CHATEAU SOCIANDO MALLET 法國波爾多紅葡萄酒 2022年 750毫升",
-                  "id": "141859",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261202_02.jpg",
-                  "subtitle": "20261203~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；省下金額310元；禁止酒駕，未滿十八歲禁止飲酒；活動數量有限，售完為止。"
-                },
-                {
-                  "title": "WEILIH 維力 香菜牛肉風味麵 每包110公克 12包入",
-                  "id": "157231",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261202_03.jpg",
-                  "subtitle": "20261203~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；省下金額70元；活動數量有限，售完為止。"
-                },
-                {
-                  "title": "SENNARIDO 千成堂 柚子杏仁果 208公克",
-                  "id": "162022",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261202_04.jpg",
-                  "subtitle": "20261203~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；省下金額54元；活動數量有限，售完為止。"
-                },
-                {
-                  "title": "HOTEL GRAND 萊賽爾雙人桑蠶絲四季被 尺寸約180×210公分",
-                  "id": "163106",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261202_05.jpg",
-                  "subtitle": "20261203~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；省下金額600元；商品實際款式及尺寸以賣場陳列為準；活動數量有限，售完為止。"
-                },
-                {
-                  "title": "SENKA 專科 超微米潔顏乳 每條150公克 4條入",
-                  "id": "163544",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261202_06.jpg",
-                  "subtitle": "20261203~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；省下金額80元；活動數量有限，售完為止。"
-                },
-                {
-                  "title": "F-SEASONS 54吋極致撥水特大自動折傘 160公克",
-                  "id": "164046",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261202_07.jpg",
-                  "subtitle": "20261203~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；省下金額100元；活動數量有限，售完為止。"
-                },
-                {
-                  "title": "SAPUTO 乾酪條 48條入 共1.36公斤",
-                  "id": "7068950",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261202_08.jpg",
-                  "subtitle": "20261203~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；省下金額80元；活動數量有限，售完為止。"
-                }
-              ]
-            }
-          },
-          {
-            "title": "20261202~20261206",
-            "subtitle": "20261202~20261206",
-            "type": "sub|textonly",
-            "thumbnail": "/black2026/20261201_01.jpg",
-            "extra": {
-              "extra": [
-                {
-                  "title": "SEAGATE 10TB 3.5吋桌上型擴充硬碟 STKP10000400",
-                  "id": "133424",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261201_01.jpg",
-                  "subtitle": "20261202~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；省下金額1500元；活動數量有限，售完為止。"
-                },
-                {
-                  "title": "ELECTROLUX 伊萊克斯 空氣清淨機 PA91-406GY",
-                  "id": "136398",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261201_02.jpg",
-                  "subtitle": "20261202~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；省下金額2670元；活動數量有限，售完為止。"
-                },
-                {
-                  "title": "24K黃金古法天賜鴻福鎖包 商品總重386厘／14.5克",
-                  "id": "159239",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261201_03.jpg",
-                  "subtitle": "20261202~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；省下金額5000元；活動數量有限，售完為止。"
-                },
-                {
-                  "title": "SILCOT 絲花 潤澤化妝棉 每包40片 16包入",
-                  "id": "160826",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261201_04.jpg",
-                  "subtitle": "20261202~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；省下金額150元；活動數量有限，售完為止。"
-                },
-                {
-                  "title": "SONY 75吋 4K顯示器 Y-75XR31TM2",
-                  "id": "163490",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261201_05.jpg",
-                  "subtitle": "20261202~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；省下金額13400元；活動數量有限，售完為止。"
-                },
-                {
-                  "title": "NINJA CRISPI 便攜式氣炸鍋 3.8公升 FN090TWWH",
-                  "id": "164596",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261201_06.jpg",
-                  "subtitle": "20261202~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；省下金額1180元；活動數量有限，售完為止。"
-                },
-                {
-                  "title": "DYSON 戴森 噴射氣流空氣清淨機 HJ10 HUSHJET",
-                  "id": "164647",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261201_07.jpg",
-                  "subtitle": "20261202~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；省下金額1700元；活動數量有限，售完為止。"
-                },
-                {
-                  "title": "空運新鮮大西洋鮭魚",
-                  "id": "185133",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261201_08.jpg",
-                  "subtitle": "20261202~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；每公斤專案活動售價579元；本商品為秤重商品，商品實際內容以賣場實物為準；活動數量有限，售完為止。"
-                },
-                {
-                  "title": "PGI 名廚美饌 港式蘿蔔糕 每包1.2公斤 2包入",
-                  "id": "97117",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261201_09.jpg",
-                  "subtitle": "20261202~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；省下金額70元；活動數量有限，售完為止。"
-                },
-                {
-                  "title": "CALVIN KLEIN 男棉質彈性內褲 四入組 美國尺寸S-XL",
-                  "id": "2376000-3",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261201_10.jpg",
-                  "subtitle": "20261202~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；省下金額190元；商品實際款式及尺寸以賣場陳列為準；活動數量有限，售完為止。"
-                },
-                {
-                  "title": "COLGATE 高露潔 超濃密軟毛牙刷 8入",
-                  "id": "325168",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261201_11.jpg",
-                  "subtitle": "20261202~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；省下金額100元；活動數量有限，售完為止。"
-                },
-                {
-                  "title": "FREY 綜合瑞士巧克力球旋轉木馬音樂盒 380公克",
-                  "id": "772027",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261201_12.jpg",
-                  "subtitle": "20261202~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；省下金額100元；活動數量有限，售完為止。"
-                }
-              ]
-            }
-          },
-          {
-            "title": "20261201~20261206",
-            "subtitle": "20261201~20261206",
-            "type": "sub|textonly",
-            "thumbnail": "/black2026/20261130_01.jpg",
-            "extra": {
-              "extra": [
-                {
-                  "title": "TCL 272公升直立式無霜冷凍櫃 P272SDS",
-                  "id": "134314",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261130_01.jpg",
-                  "subtitle": "20261201~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；省下金額3300元；活動數量有限，售完為止。"
-                },
-                {
-                  "title": "PHILIPS 飛利浦 SONICARE 充電式智能音波牙刷 HX3665 二握柄／二刷頭",
-                  "id": "153350",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261130_02.jpg",
-                  "subtitle": "20261201~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；省下金額1100元；活動數量有限，售完為止。"
-                },
-                {
-                  "title": "ENERGIZER 勁量 四合一多功能救車電源",
-                  "id": "154389",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261130_03.jpg",
-                  "subtitle": "20261201~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；省下金額760元；活動數量有限，售完為止。"
-                },
-                {
-                  "title": "INBODY 家用型便攜式藍牙體脂計 H20N",
-                  "id": "156953",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261130_04.jpg",
-                  "subtitle": "20261201~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；省下金額1600元；活動數量有限，售完為止。"
-                },
-                {
-                  "title": "WHIRLPOOL 惠而浦 定頻除濕機 12公升 WDEE123HTW",
-                  "id": "158446",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261130_05.jpg",
-                  "subtitle": "20261201~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；省下金額2600元；活動數量有限，售完為止。"
-                },
-                {
-                  "title": "24K黃金琉璃手鍊 商品總重240厘／9克",
-                  "id": "158915",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261130_06.jpg",
-                  "subtitle": "20261201~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；省下金額2600元；活動數量有限，售完為止。"
-                },
-                {
-                  "title": "CATERPILLAR 男刷毛連帽上衣 亞洲尺寸S-XL",
-                  "id": "159414",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261130_07.jpg",
-                  "subtitle": "20261201~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；省下金額150元；活動數量有限，售完為止。；商品實際款式及尺寸以賣場陳列為準。"
-                },
-                {
-                  "title": "澳洲製 精油洗手液 每瓶750毫升 2瓶入",
-                  "id": "160904",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261130_08.jpg",
-                  "subtitle": "20261201~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；省下金額90元；活動數量有限，售完為止。"
-                },
-                {
-                  "title": "QV 神經醯胺保濕霜 每罐500公克 2罐入",
-                  "id": "161399",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261130_09.jpg",
-                  "subtitle": "20261201~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；省下金額230元；活動數量有限，售完為止。"
-                },
-                {
-                  "title": "MON PETIT 貓倍麗 貓罐頭三種口味 每罐80公克 24罐入",
-                  "id": "95452",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261130_10.jpg",
-                  "subtitle": "20261201~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；省下金額150元；活動數量有限，售完為止。"
-                },
-                {
-                  "title": "QUAKER 桂格 高鈣高蛋白飲 核桃牛奶風味 每瓶250毫升 24瓶入",
-                  "id": "162643",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261130_11.jpg",
-                  "subtitle": "20261201~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；省下金額160元；活動數量有限，售完為止。"
-                },
-                {
-                  "title": "ASUS 18吋電競筆記型電腦 FA808PMR-0021A8940HX",
-                  "id": "162980",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261130_12.jpg",
-                  "subtitle": "20261201~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；省下金額16000元；活動數量有限，售完為止。"
-                },
-                {
-                  "title": "SONY PS5 主機遊戲雙手把同捆組",
-                  "id": "164035",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261130_13.jpg",
-                  "subtitle": "20261201~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；省下金額4200元；活動數量有限，售完為止。"
-                },
-                {
-                  "title": "HAIR RECIPE 蘋果生薑強韌修護洗髮露 每瓶530毫升 3瓶入",
-                  "id": "164148",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261130_14.jpg",
-                  "subtitle": "20261201~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；省下金額160元；活動數量有限，售完為止。"
-                },
-                {
-                  "title": "TOMMY HILFIGER 男1/4拉鍊毛衣 亞洲尺寸S-XL",
-                  "id": "2010517",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261130_15.jpg",
-                  "subtitle": "20261201~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；省下金額220元；活動數量有限，售完為止。；商品實際款式及尺寸以賣場陳列為準。"
-                },
-                {
-                  "title": "龍虎石斑下巴 1公斤",
-                  "id": "486794",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261130_16.jpg",
-                  "subtitle": "20261201~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；省下金額80元；活動數量有限，售完為止。；商品實際內容以賣場實物為準。"
-                },
-                {
-                  "title": "KOPIKO 咖啡糖分享組 每包150公克 10包入",
-                  "id": "555551",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261130_17.jpg",
-                  "subtitle": "20261201~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；省下金額60元；活動數量有限，售完為止。"
-                }
-              ]
-            }
-          },
-          {
-            "title": "線上購物 20261130~20261206",
-            "subtitle": "20261130~20261206",
-            "type": "sub|textonly",
-            "thumbnail": "/black2026/20261129_1001.jpg",
-            "extra": {
-              "extra": [
-                {
-                  "title": "SHARP 夏普 480公升經典喚鮮變頻雙門冰箱 SJ-NP48B-SL",
-                  "id": "159184",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261129_1001.jpg",
-                  "subtitle": "20261130~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；省下金額6000元；僅限線上購物；圖片標示活動至2026/12/06；活動數量有限，售完為止。"
-                },
-                {
-                  "title": "VILSON 米森 無加糖分離大豆蛋白飲 可可／紅茶／原味 1250公克",
-                  "id": "159497/159496/159495",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261129_1002.jpg",
-                  "subtitle": "20261130~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；省下金額280元；僅限線上購物；圖片標示活動至2026/12/06；活動數量有限，售完為止。"
-                },
-                {
-                  "title": "KIRKLAND SIGNATURE 科克蘭 冷凍養殖帶尾超大生蝦仁 每包908公克 8包入",
-                  "id": "2422551",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261129_1003.jpg",
-                  "subtitle": "20261130~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；省下金額550元；僅限線上購物；圖片標示活動至2026/12/06；活動數量有限，售完為止。"
-                }
-              ]
-            }
-          },
-          {
-            "title": "20261130~20261206",
-            "subtitle": "20261130~20261206",
-            "type": "sub|textonly",
-            "thumbnail": "/black2026/20261129_01.jpg",
-            "extra": {
-              "extra": [
-                {
-                  "title": "ZWILLING 德國雙人 不鏽鋼真空保溫瓶 1公升",
-                  "id": "138421",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261129_01.jpg",
-                  "subtitle": "20261130~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；省下金額140元；活動數量有限，售完為止。"
-                },
-                {
-                  "title": "TATUNG 大同 11人份全不鏽鋼電鍋 TAC-11C-M全配版",
-                  "id": "141936",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261129_02.jpg",
-                  "subtitle": "20261130~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；省下金額420元；活動數量有限，售完為止。"
-                },
-                {
-                  "title": "CRV 安控 通用洩壓裝置瓦斯罐 每罐250公克 12罐入",
-                  "id": "142038",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261129_03.jpg",
-                  "subtitle": "20261130~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；省下金額70元；活動數量有限，售完為止。"
-                },
-                {
-                  "title": "VITAMIX 全營養調理機含隨行杯 ASCENT E310",
-                  "id": "149146",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261129_04.jpg",
-                  "subtitle": "20261130~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；省下金額4400元；活動數量有限，售完為止。"
-                },
-                {
-                  "title": "WHISPER 好自在 熊抱散熱安睡褲 24片入",
-                  "id": "152953",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261129_05.jpg",
-                  "subtitle": "20261130~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；省下金額120元；活動數量有限，售完為止。"
-                },
-                {
-                  "title": "PHILIPS 飛利浦 85吋 MINILED 顯示器 85MLED800",
-                  "id": "153522",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261129_06.jpg",
-                  "subtitle": "20261130~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；省下金額10000元；活動數量有限，售完為止。"
-                },
-                {
-                  "title": "SIMPLY 超濃代謝夜酵素錠 EX 每盒30錠 2盒入",
-                  "id": "153709",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261129_07.jpg",
-                  "subtitle": "20261130~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；省下金額160元；活動數量有限，售完為止。"
-                },
-                {
-                  "title": "MOROCCAN BEAUTY 摩洛哥水感修護護髮素 每瓶430毫升 2瓶入",
-                  "id": "155673",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261129_08.jpg",
-                  "subtitle": "20261130~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；省下金額160元；活動數量有限，售完為止。"
-                },
-                {
-                  "title": "SAMSUNG 43吋移動式智慧聯網螢幕組 S43FM703UC-FOLLOWME",
-                  "id": "159328",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261129_09.jpg",
-                  "subtitle": "20261130~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；省下金額3200元；活動數量有限，售完為止。"
-                },
-                {
-                  "title": "KOBAYASHI 小林製藥 小白兔竹炭握式暖暖包 30入",
-                  "id": "45678",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261129_10.jpg",
-                  "subtitle": "20261130~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；省下金額70元；活動數量有限，售完為止。"
-                },
-                {
-                  "title": "L’OREAL 巴黎萊雅 玻尿酸豐盈洗髮露 每瓶660毫升 2瓶入＋80毫升",
-                  "id": "159913",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261129_11.jpg",
-                  "subtitle": "20261130~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；省下金額200元；活動數量有限，售完為止。"
-                },
-                {
-                  "title": "NEUTROGENA 露得清 肌緻新生A醇精華 30毫升×2入＋5毫升×3入",
-                  "id": "159923",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261129_12.jpg",
-                  "subtitle": "20261130~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；省下金額270元；活動數量有限，售完為止。"
-                },
-                {
-                  "title": "WOKY 哈哈鍋 不沾深煎鍋 含玻璃上蓋及矽膠鍋鏟 28公分",
-                  "id": "160940",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261129_13.jpg",
-                  "subtitle": "20261130~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；省下金額400元；活動數量有限，售完為止。"
-                },
-                {
-                  "title": "WHISPER 好自在 清新淨味液體衛生棉24公分 60片入",
-                  "id": "161389",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261129_14.jpg",
-                  "subtitle": "20261130~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；省下金額210元；活動數量有限，售完為止。"
-                },
-                {
-                  "title": "WHISPER 好自在 清新淨味液體衛生棉27公分 52片入",
-                  "id": "161390",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261129_15.jpg",
-                  "subtitle": "20261130~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；省下金額200元；活動數量有限，售完為止。"
-                },
-                {
-                  "title": "LG 55吋 OLED 顯示器 OLED55B6PTA",
-                  "id": "162871",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261129_16.jpg",
-                  "subtitle": "20261130~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；省下金額10000元；活動數量有限，售完為止。"
-                },
-                {
-                  "title": "ZWILLING 德國雙人 PURE 不鏽鋼雙耳湯鍋含蓋 4件組",
-                  "id": "163028",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261129_17.jpg",
-                  "subtitle": "20261130~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；省下金額800元；活動數量有限，售完為止。"
-                },
-                {
-                  "title": "PHILIPS 飛利浦 全自動義式咖啡機 EP5548",
-                  "id": "163040",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261129_18.jpg",
-                  "subtitle": "20261130~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；省下金額6000元；活動數量有限，售完為止。"
-                },
-                {
-                  "title": "ELECTROLUX 伊萊克斯 60公分獨立式洗碗機 EFF558ISXA",
-                  "id": "164607",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261129_19.jpg",
-                  "subtitle": "20261130~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；省下金額10000元；活動數量有限，售完為止。"
-                },
-                {
-                  "title": "DREAME 追覓 洗地機 H14",
-                  "id": "164627",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261129_20.jpg",
-                  "subtitle": "20261130~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；省下金額1600元；活動數量有限，售完為止。"
-                },
-                {
-                  "title": "FEBREZE 風倍清 織物除菌消臭噴霧 370毫升＋320毫升×4入",
-                  "id": "215928",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261129_21.jpg",
-                  "subtitle": "20261130~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；省下金額114元；活動數量有限，售完為止。"
-                },
-                {
-                  "title": "KEWPIE 焙煎胡麻醬 1公升",
-                  "id": "2536022",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261129_22.jpg",
-                  "subtitle": "20261130~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；省下金額59元；活動數量有限，售完為止。"
-                }
-              ]
-            }
-          },
-          {
-            "title": "20261129~20261206",
-            "subtitle": "20261129~20261206",
-            "type": "sub|textonly",
-            "thumbnail": "/black2026/20261128_01.jpg",
-            "extra": {
-              "extra": [
-                {
-                  "title": "OSRAM 歐司朗 15W LED嵌燈 2入組",
-                  "id": "150331",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261128_01.jpg",
-                  "subtitle": "20261129~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；省下金額90元；活動數量有限，售完為止。"
-                },
-                {
-                  "title": "PHILIPS 飛利浦 抗敏除甲醛清淨機 AC0917",
-                  "id": "148769",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261128_02.jpg",
-                  "subtitle": "20261129~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；省下金額2500元；活動數量有限，售完為止。"
-                },
-                {
-                  "title": "INTEX 城堡彈跳池 175×175×135公分",
-                  "id": "158245",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261128_03.jpg",
-                  "subtitle": "20261129~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；省下金額700元；活動數量有限，售完為止。"
-                },
-                {
-                  "title": "BRITA STYLE ECO 永續純淨濾水壺 3.6公升 附MAXTRA PRO濾芯",
-                  "id": "158040",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261128_04.jpg",
-                  "subtitle": "20261129~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；省下金額1050元；活動數量有限，售完為止。"
-                },
-                {
-                  "title": "KIRKLAND SIGNATURE 科克蘭 夏威夷豆杏仁脆餅 21入",
-                  "id": "1570561",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261128_05.jpg",
-                  "subtitle": "20261129~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；省下金額50元；商品實際內容以賣場實物為準。；活動數量有限，售完為止。"
-                },
-                {
-                  "title": "STAUB 雪花雕花琺瑯鑄鐵鍋 24公分／3.6公升",
-                  "id": "161148",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261128_06.jpg",
-                  "subtitle": "20261129~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；省下金額1200元；商品實際顏色以賣場陳列為準。；活動數量有限，售完為止。"
-                },
-                {
-                  "title": "LEGO 樂高 MERCEDES-BENZ 卡車起重機 TECHNIC 42242",
-                  "id": "160559",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261128_07.jpg",
-                  "subtitle": "20261129~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；省下金額750元；活動數量有限，售完為止。"
-                },
-                {
-                  "title": "24K黃金項鍊 花開富貴 1010厘／37.875克",
-                  "id": "149283",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261128_08.jpg",
-                  "subtitle": "20261129~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；省下金額11000元；活動數量有限，售完為止。"
-                },
-                {
-                  "title": "PAMPERS 幫寶適 安睡褲 XL 102片／XXL 93片／XXXL 87片",
-                  "id": "159716/159717/159718",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261128_09.jpg",
-                  "subtitle": "20261129~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；省下金額320元；活動數量有限，售完為止。"
-                },
-                {
-                  "title": "PHILIPS 飛利浦 65吋 QLED顯示器 65PQT7891",
-                  "id": "162875",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261128_10.jpg",
-                  "subtitle": "20261129~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；省下金額3900元；活動數量有限，售完為止。"
-                },
-                {
-                  "title": "PHILIPS 飛利浦 75吋 QLED顯示器 75PQT7891",
-                  "id": "162876",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261128_11.jpg",
-                  "subtitle": "20261129~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；省下金額5600元；活動數量有限，售完為止。"
-                },
-                {
-                  "title": "ELECTROLUX 伊萊克斯 清淨除濕機 10公升 ED1031WD",
-                  "id": "162964",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261128_12.jpg",
-                  "subtitle": "20261129~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；省下金額2200元；活動數量有限，售完為止。"
-                },
-                {
-                  "title": "WEDGWOOD 300織純棉床包兩用被套四件組 雙人",
-                  "id": "163188/163189",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261128_13.jpg",
-                  "subtitle": "20261129~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；省下金額1000元；商品實際款式及尺寸以賣場陳列為準。；活動數量有限，售完為止。"
-                },
-                {
-                  "title": "WEDGWOOD 300織純棉床包兩用被套四件組 雙人加大",
-                  "id": "163193/163194",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261128_14.jpg",
-                  "subtitle": "20261129~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；省下金額1100元；商品實際款式及尺寸以賣場陳列為準。；活動數量有限，售完為止。"
-                },
-                {
-                  "title": "LEGO 樂高 飛行課／劫掠者前哨和劫掠獸 76447／21278",
-                  "id": "163205",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261128_15.jpg",
-                  "subtitle": "20261129~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；省下金額400元；活動數量有限，售完為止。"
-                },
-                {
-                  "title": "APPLE 蘋果 MAC MINI M6晶片 12核心CPU／12核心GPU／雙16核心神經網路引擎 16GB記憶體 256GB SSD MHQK4TA/A",
-                  "id": "163885",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261128_16.jpg",
-                  "subtitle": "20261129~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；省下金額3000元；活動數量有限，售完為止。"
-                },
-                {
-                  "title": "KIRKLAND SIGNATURE 科克蘭 香蔥牛軋餅 38入",
-                  "id": "164186",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261128_17.jpg",
-                  "subtitle": "20261129~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；省下金額50元；商品實際內容以賣場實物為準。；活動數量有限，售完為止。"
-                },
-                {
-                  "title": "ARPHA 十二合一智慧電子鎖 J2 12IN1 SMART LOCK",
-                  "id": "164298",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261128_18.jpg",
-                  "subtitle": "20261129~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；省下金額6000元；活動數量有限，售完為止。"
-                },
-                {
-                  "title": "WONDER TIME 每日堅果 每包30公克 30包入",
-                  "id": "268168",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261128_19.jpg",
-                  "subtitle": "20261129~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；省下金額100元；活動數量有限，售完為止。"
-                }
-              ]
-            }
-          },
-          {
-            "title": "20261128~20261206",
-            "subtitle": "20261128~20261206",
-            "type": "sub|textonly",
-            "thumbnail": "/black2026/20261127_02.jpg",
-            "extra": {
-              "extra": [
-                {
-                  "title": "聖沛黎洛 氣泡礦泉水 寶特瓶裝",
-                  "id": "56570",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261127_01.jpg",
-                  "subtitle": "20261128~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；省下金額150元；活動數量有限，售完為止。"
-                },
-                {
-                  "title": "GODIVA 牛奶巧克力冰淇淋 1.32公斤",
-                  "id": "160965",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261127_02.jpg",
-                  "subtitle": "20261128~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；省下金額150元；活動數量有限，售完為止。"
-                },
-                {
-                  "title": "ZWILLING BBQ+ 二合一止滑竹製砧板附托盤",
-                  "id": "160927",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261127_03.jpg",
-                  "subtitle": "20261128~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；省下金額250元；活動數量有限，售完為止。"
-                },
-                {
-                  "title": "DYSON 戴森 強效極靜空氣清淨機 BP02",
-                  "id": "154675",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261127_04.jpg",
-                  "subtitle": "20261128~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；省下金額1700元；活動數量有限，售完為止。"
-                },
-                {
-                  "title": "24K黃金項鍊 花飛蝶舞 1485厘／55.6875克",
-                  "id": "149284",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261127_05.jpg",
-                  "subtitle": "20261128~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；省下金額18100元；活動數量有限，售完為止。"
-                },
-                {
-                  "title": "LG UV抑菌雙變頻除濕機 16公升 MD161QBEO",
-                  "id": "146161",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261127_06.jpg",
-                  "subtitle": "20261128~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；省下金額3400元；活動數量有限，售完為止。"
-                },
-                {
-                  "title": "999.9財富女金條 500克",
-                  "id": "145248",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261127_07.jpg",
-                  "subtitle": "20261128~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；省下金額30000元；活動數量有限，售完為止。"
-                },
-                {
-                  "title": "TEFAL 法國特福 綠生活系列陶瓷不沾鍋具含蓋 3件組",
-                  "id": "142941",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261127_08.jpg",
-                  "subtitle": "20261128~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；省下金額880元；活動數量有限，售完為止。"
-                },
-                {
-                  "title": "FEIT 7.5W LED可調色溫球泡燈 5入",
-                  "id": "142186",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261127_09.jpg",
-                  "subtitle": "20261128~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；省下金額150元；活動數量有限，售完為止。"
-                },
-                {
-                  "title": "CHATEAU SMITH HAUT LAFITTE 法國波爾多紅葡萄酒 2022年 750毫升",
-                  "id": "142118",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261127_10.jpg",
-                  "subtitle": "20261128~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；省下金額1140元；禁止酒駕，未滿十八歲禁止飲酒；活動數量有限，售完為止。"
-                },
-                {
-                  "title": "TCL 65吋 QD-MINILED顯示器 65A400M",
-                  "id": "163127",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261127_11.jpg",
-                  "subtitle": "20261128~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；省下金額5800元；活動數量有限，售完為止。"
-                },
-                {
-                  "title": "DYSON 戴森 手提無線吸塵器 V8 SV25 FLUFFY",
-                  "id": "163491",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261127_12.jpg",
-                  "subtitle": "20261128~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；省下金額800元；活動數量有限，售完為止。"
-                },
-                {
-                  "title": "YOSHIKAWA 日本製不鏽鋼木把湯鍋 18／20公分 2件組",
-                  "id": "168190",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261127_13.jpg",
-                  "subtitle": "20261128~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；省下金額216元；活動數量有限，售完為止。"
-                },
-                {
-                  "title": "TOMMY HILFIGER 男刷毛長袖上衣 美國尺寸S-XL",
-                  "id": "2010534",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261127_14.jpg",
-                  "subtitle": "20261128~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；省下金額200元；商品實際款式及尺寸以賣場陳列為準；活動數量有限，售完為止。"
-                },
-                {
-                  "title": "TRUE NORTH 男100%美麗諾羊毛上衣 亞洲尺寸S-XL",
-                  "id": "2025450",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261127_15.jpg",
-                  "subtitle": "20261128~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；省下金額160元；商品實際款式及尺寸以賣場陳列為準；活動數量有限，售完為止。"
-                },
-                {
-                  "title": "SAN PELLEGRINO 聖沛黎洛 氣泡礦泉水寶特瓶裝 每瓶1公升 12瓶入",
-                  "id": "56570",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261127_16.jpg",
-                  "subtitle": "20261128~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；省下金額100元；活動數量有限，售完為止。"
-                },
-                {
-                  "title": "OCEAN SPRAY 全果蔓越莓乾 1.36公斤",
-                  "id": "620856",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261127_17.jpg",
-                  "subtitle": "20261128~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；省下金額90元；活動數量有限，售完為止。"
-                },
-                {
-                  "title": "刻花魷魚 700公克",
-                  "id": "701333",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261127_18.jpg",
-                  "subtitle": "20261128~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；省下金額86元；商品實際內容以賣場實物為準；活動數量有限，售完為止。"
-                },
-                {
-                  "title": "COLONA 香辣甜洋蔥醬 每瓶865公克 2瓶入",
-                  "id": "8588657",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261127_19.jpg",
-                  "subtitle": "20261128~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；省下金額80元；活動數量有限，售完為止。"
-                }
-              ]
-            }
-          },
-          {
-            "title": "20261127~20261206",
-            "subtitle": "20261127~20261206",
-            "type": "sub|textonly",
-            "thumbnail": "/black2026/20261126_01.jpg",
-            "extra": {
-              "extra": [
-                {
-                  "title": "QUAKER 桂格 黃金麩片燕麥片 1.7公斤",
-                  "id": "108128",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261126_01.jpg",
-                  "subtitle": "20261127~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；活動數量有限，售完為止。"
-                },
-                {
-                  "title": "LG PURICARE 360度空氣清淨機 AS651DWH0",
-                  "id": "136662",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261126_02.jpg",
-                  "subtitle": "20261127~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；活動數量有限，售完為止。"
-                },
-                {
-                  "title": "BOSE 兩件式家庭劇院組 SOUNDBAR550+BASS MODULE500",
-                  "id": "142073",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261126_03.jpg",
-                  "subtitle": "20261127~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；活動數量有限，售完為止。"
-                },
-                {
-                  "title": "TANGYUE RESORT 湯悅溫泉會館 雙人一泊三食住宿券 含兩客早餐晚餐及下午茶、兩人浴衣體驗一小時",
+                  "title": "PHILIPS 飛利浦 全自動美式研磨咖啡機 HD7761",
+                  "id": "152807",
+                  "price": [
+                    3499
+                  ],
+                  "discount": [
+                    1000
+                  ],
+                  "type": "product",
+                  "thumbnail": "/2026/20270108_1000_01.jpg",
+                  "subtitle": "20270118~20270214",
+                  "extra": "活動期間 20270118~20270214；新高雄店、北投店、嘉義店限定；活動數量有限，售完為止。"
+                },
+                {
+                  "title": "洗衣槽清潔劑 120公克×16包",
+                  "id": "131144",
+                  "price": [
+                    549
+                  ],
+                  "discount": [
+                    110
+                  ],
+                  "type": "product",
+                  "thumbnail": "/2026/20270108_1000_02.jpg",
+                  "subtitle": "20270118~20270214",
+                  "extra": "ORANGE HOUSE 橘子工坊；活動期間 20270118~20270214；活動數量有限，售完為止。"
+                },
+                {
+                  "title": "道地的偉特奶油太妃糖 1000公克",
+                  "id": "126427",
+                  "price": [
+                    399
+                  ],
+                  "discount": [
+                    80
+                  ],
+                  "type": "product",
+                  "thumbnail": "/2026/20270108_1000_03.jpg",
+                  "subtitle": "20270118~20270214",
+                  "extra": "WERTHER’S 偉特；活動期間 20270118~20270214；活動數量有限，售完為止。"
+                },
+                {
+                  "title": "玉荷包荔枝四季春 490毫升×24瓶",
+                  "id": "149839",
+                  "price": [
+                    529
+                  ],
+                  "discount": [
+                    110
+                  ],
+                  "type": "product",
+                  "thumbnail": "/2026/20270108_1000_04.jpg",
+                  "subtitle": "20270118~20270214",
+                  "extra": "HOHOCHA 喝喝茶；活動期間 20270118~20270214；活動數量有限，售完為止。"
+                },
+                {
+                  "title": "沖泡即食裙帶菜湯 每包180公克",
+                  "id": "136615",
+                  "price": [
+                    219
+                  ],
+                  "discount": [
+                    44
+                  ],
+                  "type": "product",
+                  "thumbnail": "/2026/20270108_1000_05.jpg",
+                  "subtitle": "20270118~20270214",
+                  "extra": "KUZE FUKU 久世福；活動期間 20270118~20270214；活動數量有限，售完為止。"
+                },
+                {
+                  "title": "雞白湯 SOBA 拉麵 每包133公克×10包",
+                  "id": "160763",
+                  "price": [
+                    599
+                  ],
+                  "discount": [
+                    120
+                  ],
+                  "type": "product",
+                  "thumbnail": "/2026/20270108_1000_06.jpg",
+                  "subtitle": "20270118~20270214",
+                  "extra": "GINZA KAGARI 銀座篝；活動期間 20270118~20270214；活動數量有限，售完為止。"
+                },
+                {
+                  "title": "去頭阿根廷紅蝦 908公克",
+                  "id": "403007",
+                  "price": [
+                    725
+                  ],
+                  "discount": [
+                    145
+                  ],
+                  "type": "product",
+                  "thumbnail": "/2026/20270108_1000_07.jpg",
+                  "subtitle": "20270118~20270214",
+                  "extra": "ARGENTINA RED SHRIMP；活動期間 20270118~20270214；活動數量有限，售完為止。"
+                },
+                {
+                  "title": "冷凍雞肉捲 每個220公克×6個",
+                  "id": "68068",
+                  "price": [
+                    359
+                  ],
+                  "discount": [
+                    74
+                  ],
+                  "type": "product",
+                  "thumbnail": "/2026/20270108_1000_08.jpg",
+                  "subtitle": "20270118~20270214",
+                  "extra": "RED DRAGON 紅龍；活動期間 20270118~20270214；活動數量有限，售完為止。"
+                },
+                {
+                  "title": "絨毛方形抱枕 50×50公分",
+                  "id": "3059503",
+                  "price": [
+                    485
+                  ],
+                  "discount": [
+                    100
+                  ],
+                  "type": "product",
+                  "thumbnail": "/2026/20270108_1000_09.jpg",
+                  "subtitle": "20270118~20270214",
+                  "extra": "MON CHATEAU；款式以賣場陳列為準；活動期間 20270118~20270214；活動數量有限，售完為止。"
+                },
+                {
+                  "title": "雙人一泊三食住宿券",
                   "id": "145693",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261126_04.jpg",
-                  "subtitle": "20261127~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；活動數量有限，售完為止。；住宿券內容及使用條件以商品說明為準。"
-                },
-                {
-                  "title": "ORANGE HOUSE 橘子工坊 天然制菌除臭酵素洗衣膠囊 每袋48顆 2袋入",
-                  "id": "149481",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261126_05.jpg",
-                  "subtitle": "20261127~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；活動數量有限，售完為止。"
-                },
-                {
-                  "title": "KOH 純椰子水 每瓶250毫升 24瓶入",
-                  "id": "154461",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261126_06.jpg",
-                  "subtitle": "20261127~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；活動數量有限，售完為止。"
-                },
-                {
-                  "title": "EUFY 三合一掃地機器人 E20 T2070",
-                  "id": "157135",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261126_07.jpg",
-                  "subtitle": "20261127~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；活動數量有限，售完為止。"
-                },
-                {
-                  "title": "ROBOROCK 石頭 掃拖機器人 QREVO S C",
-                  "id": "157314",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261126_08.jpg",
-                  "subtitle": "20261127~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；活動數量有限，售完為止。"
-                },
-                {
-                  "title": "JBL 便攜式派對藍芽喇叭麥克風 PARTYBOX ESSENTIAL 2 PBM100",
-                  "id": "159705",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261126_09.jpg",
-                  "subtitle": "20261127~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；活動數量有限，售完為止。"
-                },
-                {
-                  "title": "NEW BALANCE 996經典復古運動鞋 男鞋／女鞋 美國尺寸男8-11、女6-8.5",
-                  "id": "160660/160661",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261126_10.jpg",
-                  "subtitle": "20261127~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；活動數量有限，售完為止。；商品實際款式及尺寸以賣場陳列為準。"
-                },
-                {
-                  "title": "HAAGEN-DAZS 哈根達斯 濃醇雙享雪酥 每盒62.3公克 10入",
-                  "id": "160877",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261126_11.jpg",
-                  "subtitle": "20261127~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；活動數量有限，售完為止。"
-                },
-                {
-                  "title": "LG 65吋 QNED顯示器 65QNED70BTA",
-                  "id": "162870",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261126_12.jpg",
-                  "subtitle": "20261127~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；活動數量有限，售完為止。"
-                },
-                {
-                  "title": "ASUS 16吋筆記型電腦 X1652DA-0021S3501U",
-                  "id": "162982",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261126_13.jpg",
-                  "subtitle": "20261127~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；活動數量有限，售完為止。"
-                },
-                {
-                  "title": "TCL 75吋 QD-MINILED 顯示器 75A400M",
-                  "id": "163105",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261126_14.jpg",
-                  "subtitle": "20261127~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；活動數量有限，售完為止。"
-                },
-                {
-                  "title": "KUNDAL 塔羅香氛擴香組 每瓶320毫升 3瓶入",
-                  "id": "163115",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261126_15.jpg",
-                  "subtitle": "20261127~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；活動數量有限，售完為止。"
-                },
-                {
-                  "title": "WANCHAI FERRY 灣仔碼頭 冷凍脆皮爆汁煎餃 高麗菜豬肉口味 每包400公克 4包入",
-                  "id": "163357",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261126_16.jpg",
-                  "subtitle": "20261127~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；活動數量有限，售完為止。"
-                },
-                {
-                  "title": "MSI 17.3吋電競筆記型電腦 B2RWFKG-426TW",
-                  "id": "163468",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261126_17.jpg",
-                  "subtitle": "20261127~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；活動數量有限，售完為止。"
-                },
-                {
-                  "title": "SILCOT 絲花 美顏洗臉巾 每包40張 8包入",
-                  "id": "158787",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261126_18.jpg",
-                  "subtitle": "20261127~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；活動數量有限，售完為止。"
-                },
-                {
-                  "title": "DREAME 追覓 洗地機 H14 PRO",
-                  "id": "164629",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261126_19.jpg",
-                  "subtitle": "20261127~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；活動數量有限，售完為止。"
-                },
-                {
-                  "title": "0.8克拉圓形鑽石項鍊 18K白K金 VS2/I",
-                  "id": "2105439",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261126_20.jpg",
-                  "subtitle": "20261127~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；活動數量有限，售完為止。"
-                },
-                {
-                  "title": "AIRIA LIVING 旅行記憶棉頸枕 尺寸約23×22×12.5公分",
-                  "id": "696648",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261126_21.jpg",
-                  "subtitle": "20261127~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；活動數量有限，售完為止。；商品實際款式及尺寸以賣場陳列為準。"
-                }
-              ]
-            }
-          },
-          {
-            "title": "20261126~20261206",
-            "subtitle": "20261126~20261206",
-            "type": "sub|textonly",
-            "thumbnail": "/black2026/20261125_01.jpg",
-            "extra": {
-              "extra": [
-                {
-                  "title": "CUISINART 美膳雅 全自動義式咖啡機 EM-550TW",
-                  "id": "162338",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261125_01.jpg",
-                  "subtitle": "20261126~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；活動數量有限，售完為止。"
-                },
-                {
-                  "title": "LE CREUSET 鑄鐵圓形燉鍋含蓋 24公分／3.4公升",
-                  "id": "161973",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261125_02.jpg",
-                  "subtitle": "20261126~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；活動數量有限，售完為止。；商品實際顏色以賣場陳列為準。"
-                },
-                {
-                  "title": "RED COW 紅牛聰勁 濃縮乳清蛋白烏龍奶茶 2.27公斤",
-                  "id": "161377",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261125_03.jpg",
-                  "subtitle": "20261126~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；活動數量有限，售完為止。"
-                },
-                {
-                  "title": "SOFY 蘇菲 超熟睡夜用安心褲 M-L號／XL號 40片入",
-                  "id": "160907/160908",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261125_04.jpg",
-                  "subtitle": "20261126~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；活動數量有限，售完為止。"
-                },
-                {
-                  "title": "SHL BY SAHOLEA 森歐黎漾 山茶花洗髮露 1200毫升",
-                  "id": "160698",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261125_05.jpg",
-                  "subtitle": "20261126~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；活動數量有限，售完為止。"
-                },
-                {
-                  "title": "CATERPILLAR 棒球帽 單一尺寸",
-                  "id": "159689",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261125_06.jpg",
-                  "subtitle": "20261126~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；活動數量有限，售完為止。；商品實際款式及尺寸以賣場陳列為準。"
-                },
-                {
-                  "title": "SHARP 夏普 清淨除濕機 12公升 DW-CA12FT-S",
-                  "id": "158448",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261125_07.jpg",
-                  "subtitle": "20261126~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；活動數量有限，售完為止。"
-                },
-                {
-                  "title": "I-MEI MACROBIOTICS 義美生機 甜心草莓 160公克",
-                  "id": "144658",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261125_08.jpg",
-                  "subtitle": "20261126~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；活動數量有限，售完為止。"
-                },
-                {
-                  "title": "CHATEAU LYNCH BAGES 法國波爾多紅葡萄酒 2022年 750毫升",
-                  "id": "142095",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261125_09.jpg",
-                  "subtitle": "20261126~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；活動數量有限，售完為止。；禁止酒駕，未滿十八歲禁止飲酒。"
-                },
-                {
-                  "title": "ACUVUE 安視優 歐舒適每日拋棄式隱形眼鏡 90片入",
-                  "id": "",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261125_10.jpg",
-                  "subtitle": "20261126~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；活動數量有限，售完為止。；買4盒省下金額1600元。"
-                },
-                {
-                  "title": "KIRKLAND SIGNATURE 科克蘭 蒜辣薄皮脆雞桶 6入",
-                  "id": "376688",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261125_11.jpg",
-                  "subtitle": "20261126~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；活動數量有限，售完為止。"
-                },
-                {
-                  "title": "1.0克拉圓形鑽石耳環 14K白K金 VS2/I",
-                  "id": "2070151",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261125_12.jpg",
-                  "subtitle": "20261126~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；活動數量有限，售完為止。"
-                },
-                {
-                  "title": "KIRKLAND SIGNATURE 科克蘭 蒜辣薄皮脆雞桶 6入",
-                  "id": "376688",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261125_13.jpg",
-                  "subtitle": "20261126~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；活動數量有限，售完為止。"
-                },
-                {
-                  "title": "1.0克拉圓形鑽石耳環 14K白K金 VS2/I",
-                  "id": "2070151",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261125_14.jpg",
-                  "subtitle": "20261126~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；活動數量有限，售完為止。"
-                },
-                {
-                  "title": "32 DEGREES 女羽絨背心 美國尺寸S-XL",
-                  "id": "2010332",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261125_15.jpg",
-                  "subtitle": "20261126~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；活動數量有限，售完為止。；商品實際款式及尺寸以賣場陳列為準。"
-                },
-                {
-                  "title": "RASTAR 1:8收藏積木模型 92410賽車 靜態版",
-                  "id": "165220",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261125_16.jpg",
-                  "subtitle": "20261126~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；活動數量有限，售完為止。"
-                },
-                {
-                  "title": "ACER 14吋 AI筆記型電腦 ASP14-51N-52RQ",
-                  "id": "163471",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261125_17.jpg",
-                  "subtitle": "20261126~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；活動數量有限，售完為止。"
-                },
-                {
-                  "title": "SAMSUNG 55吋 NEO QLED 顯示器 QA55QN70HAXXZW",
-                  "id": "163018",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261125_18.jpg",
-                  "subtitle": "20261126~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；活動數量有限，售完為止。"
-                },
-                {
-                  "title": "ELIZABETH ARDEN 白茶香氛組香水及沐浴膠 白茶香水100毫升＋白茶粉紅蒼蘭香水50毫升＋白茶香水沐浴膠390毫升",
-                  "id": "159478",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261125_19.jpg",
-                  "subtitle": "20261126~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；活動數量有限，售完為止。"
-                },
-                {
-                  "title": "ADIDAS 遮陽帽 單一尺寸",
-                  "id": "1307681",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261125_20.jpg",
-                  "subtitle": "20261126~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；活動數量有限，售完為止。；商品實際款式及尺寸以賣場陳列為準。"
-                },
-                {
-                  "title": "1.0克拉圓形鑽石耳環 14K白K金 VS2/I",
-                  "id": "1342638",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261125_21.jpg",
-                  "subtitle": "20261126~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；活動數量有限，售完為止。"
-                }
-              ]
-            }
-          },
-          {
-            "title": "20261125~20261206",
-            "subtitle": "20261125~20261206",
-            "type": "sub|textonly",
-            "thumbnail": "/black2026/20261124_01.jpg",
-            "extra": {
-              "extra": [
-                {
-                  "title": "M2R 全罩式雙鏡安全帽 ST-303 尺寸L/XL",
-                  "id": "148152",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261124_01.jpg",
-                  "subtitle": "20261125~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；活動數量有限，售完為止。"
-                },
-                {
-                  "title": "MATSU 馬祖 高粱酒58度 600毫升",
-                  "id": "132202",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261124_02.jpg",
-                  "subtitle": "20261125~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；活動數量有限，售完為止。；禁止酒駕，未滿十八歲禁止飲酒。"
-                },
-                {
-                  "title": "KOHLER 瞬熱電腦馬桶座",
-                  "id": "143848",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261124_03.jpg",
-                  "subtitle": "20261125~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；活動數量有限，售完為止。"
-                },
-                {
-                  "title": "ACER 電動滑板車 ES SERIES 7",
-                  "id": "151497",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261124_04.jpg",
-                  "subtitle": "20261125~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；活動數量有限，售完為止。"
-                },
-                {
-                  "title": "LISTERINE 李施德霖 全效無酒精漱口水 1公升×3瓶＋250毫升",
-                  "id": "141516",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261124_05.jpg",
-                  "subtitle": "20261125~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；活動數量有限，售完為止。"
-                },
-                {
-                  "title": "SOODATEK GAN PD 140W 氮化鎵急速充電USB-C套裝",
-                  "id": "157488",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261124_06.jpg",
-                  "subtitle": "20261125~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；活動數量有限，售完為止。"
-                },
-                {
-                  "title": "PREDATOR 有線青軸鍵盤 中文注音 AETHON 303",
-                  "id": "159185",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261124_07.jpg",
-                  "subtitle": "20261125~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；活動數量有限，售完為止。"
-                },
-                {
-                  "title": "TP-LINK 旋轉式WI-FI攝影機 C212",
-                  "id": "154100",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261124_08.jpg",
-                  "subtitle": "20261125~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；活動數量有限，售完為止。"
-                },
-                {
-                  "title": "SAMSONITE 22＋29吋行李箱二入組",
-                  "id": "154097",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261124_09.jpg",
-                  "subtitle": "20261125~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；活動數量有限，售完為止。"
-                },
-                {
-                  "title": "TEMPUR 丹普 星動枕 尺寸50×31×11.5公分",
-                  "id": "159280",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261124_10.jpg",
-                  "subtitle": "20261125~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；活動數量有限，售完為止。；商品實際款式及尺寸以賣場陳列為準。"
-                },
-                {
-                  "title": "AHC 保濕B5微導化妝水 300毫升",
-                  "id": "159745",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261124_11.jpg",
-                  "subtitle": "20261125~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；活動數量有限，售完為止。"
-                },
-                {
-                  "title": "HP 16吋AI筆記型電腦 16-BV0029AU",
-                  "id": "162977",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261124_12.jpg",
-                  "subtitle": "20261125~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；活動數量有限，售完為止。"
-                },
-                {
-                  "title": "SAMSUNG 65吋MINILED顯示器 UA65M70HAXXZW",
-                  "id": "163019",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261124_13.jpg",
-                  "subtitle": "20261125~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；活動數量有限，售完為止。"
-                },
-                {
-                  "title": "ROG 無線電競滑鼠 HARPE ACE MINI",
-                  "id": "163534",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261124_14.jpg",
-                  "subtitle": "20261125~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；活動數量有限，售完為止。"
-                },
-                {
-                  "title": "STEELSERIES 有線電競耳機麥克風 ARCTIS NOVA PRO X",
-                  "id": "163536",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261124_15.jpg",
-                  "subtitle": "20261125~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；活動數量有限，售完為止。"
-                },
-                {
-                  "title": "ASUS PROART無線滑鼠 MD301",
-                  "id": "164028",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261124_16.jpg",
-                  "subtitle": "20261125~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；活動數量有限，售完為止。"
-                },
-                {
-                  "title": "AHC 溫感面膜組20入 透亮玫瑰金＋緊緻鉑金 各10片",
-                  "id": "230691",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261124_17.jpg",
-                  "subtitle": "20261125~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；活動數量有限，售完為止。"
-                },
-                {
-                  "title": "BELIF 紫芹潤澤炸彈霜 每條31毫升 2條入",
-                  "id": "254032",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261124_18.jpg",
-                  "subtitle": "20261125~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；活動數量有限，售完為止。"
-                },
-                {
-                  "title": "MORISHITA 單人舒適支撐床墊 尺寸約91×190×8公分",
-                  "id": "661888",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261124_19.jpg",
-                  "subtitle": "20261125~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；活動數量有限，售完為止。；商品實際款式及尺寸以賣場陳列為準。"
-                },
-                {
-                  "title": "MARISTEIGER 雙面砧板",
-                  "id": "676043",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261124_20.jpg",
-                  "subtitle": "20261125~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；活動數量有限，售完為止。；商品實際顏色以賣場陳列為準。"
-                },
-                {
-                  "title": "TRUE INNOVATION 主管辦公椅 尺寸約寬73×深74×高104-114公分",
-                  "id": "1782761",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261124_21.jpg",
-                  "subtitle": "20261125~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；活動數量有限，售完為止。；商品實際尺寸以賣場陳列為準。"
-                },
-                {
-                  "title": "SPACEMADE 多功能摺疊推車 尺寸約43×39×104公分",
-                  "id": "1937904",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261124_22.jpg",
-                  "subtitle": "20261125~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；活動數量有限，售完為止。；商品實際尺寸以賣場陳列為準。"
-                }
-              ]
-            }
-          },
-          {
-            "title": "20261124~20261206",
-            "subtitle": "20261124~20261206",
-            "type": "sub|textonly",
-            "thumbnail": "/black2026/20261123_01.jpg",
-            "extra": {
-              "extra": [
-                {
-                  "title": "CUISINART 美膳雅 17公升氣炸烤箱 CTOA-130PC3TW",
-                  "id": "136546",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261123_01.jpg",
-                  "subtitle": "20261124~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；活動數量有限，售完為止。"
-                },
-                {
-                  "title": "SIDIZ 人體工學網布辦公椅 尺寸約寬65×深67×高114.5公分",
-                  "id": "158418",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261123_02.jpg",
-                  "subtitle": "20261124~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；活動數量有限，售完為止。；商品實際尺寸以賣場陳列為準。"
-                },
-                {
-                  "title": "LAIFEN 徠芬 高速吹風機 MINI",
-                  "id": "163035",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261123_03.jpg",
-                  "subtitle": "20261124~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；活動數量有限，售完為止。"
-                },
-                {
-                  "title": "ZOJIRUSHI 象印 不鏽鋼真空保冷保溫瓶 每個600毫升 2入",
-                  "id": "146824",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261123_04.jpg",
-                  "subtitle": "20261124~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；活動數量有限，售完為止。；商品實際顏色以賣場陳列為準。"
-                },
-                {
-                  "title": "ASTON MARTIN F1兒童電動玩具車",
-                  "id": "150557",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261123_05.jpg",
-                  "subtitle": "20261124~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；活動數量有限，售完為止。"
-                },
-                {
-                  "title": "MCLAREN 兒童電動卡丁車",
-                  "id": "150989",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261123_06.jpg",
-                  "subtitle": "20261124~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；活動數量有限，售完為止。"
-                },
-                {
-                  "title": "BOSCH 60公分獨立式洗碗機 SMS4ITW00X",
-                  "id": "154940",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261123_07.jpg",
-                  "subtitle": "20261124~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；活動數量有限，售完為止。"
-                },
-                {
-                  "title": "TRYALL 分離豌豆植物蛋白芝麻奶風味 2.5公斤",
-                  "id": "155642",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261123_08.jpg",
-                  "subtitle": "20261124~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；活動數量有限，售完為止。"
-                },
-                {
-                  "title": "ORAL-B 歐樂B IO GUMCARE 微震科技充電式電動牙刷 兩刷柄／六刷頭",
-                  "id": "161458",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261123_09.jpg",
-                  "subtitle": "20261124~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；活動數量有限，售完為止。"
-                },
-                {
-                  "title": "CREST 隨身牙齒美白筆 每支2毫升 2支入",
-                  "id": "161599",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261123_10.jpg",
-                  "subtitle": "20261124~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；活動數量有限，售完為止。"
-                },
-                {
-                  "title": "SAMSUNG 75吋 NEO QLED 顯示器 QA75QN70HAXXZW",
-                  "id": "163016",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261123_11.jpg",
-                  "subtitle": "20261124~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；活動數量有限，售完為止。"
-                },
-                {
-                  "title": "寶可夢／酷洛米後背包 尺寸約26×14×38公分",
-                  "id": "163121",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261123_12.jpg",
-                  "subtitle": "20261124~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；活動數量有限，售完為止。"
-                },
-                {
-                  "title": "TCL 55吋 MINILED 顯示器 55A400M",
-                  "id": "163129",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261123_13.jpg",
-                  "subtitle": "20261124~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；活動數量有限，售完為止。"
-                },
-                {
-                  "title": "LEGO 樂高 暗黑插花擺飾 BOTANICALS 11513",
-                  "id": "163209",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261123_14.jpg",
-                  "subtitle": "20261124~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；活動數量有限，售完為止。"
-                },
-                {
-                  "title": "LEGO 樂高 猛毒胸像 SUPER HEROES 76356",
-                  "id": "163210",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261123_15.jpg",
-                  "subtitle": "20261124~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；活動數量有限，售完為止。"
-                },
-                {
-                  "title": "LEGO 樂高 協和號超音速客機／回到未來時光機 10318／10300",
-                  "id": "163211",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261123_16.jpg",
-                  "subtitle": "20261124~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；活動數量有限，售完為止。"
-                },
-                {
-                  "title": "LEGO 樂高 101忠狗小狗 DISNEY 43269",
-                  "id": "163213",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261123_17.jpg",
-                  "subtitle": "20261124~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；活動數量有限，售完為止。"
-                },
-                {
-                  "title": "MSI 23.8吋平面電競螢幕 G242L E14",
-                  "id": "163462",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261123_18.jpg",
-                  "subtitle": "20261124~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；活動數量有限，售完為止。"
-                },
-                {
-                  "title": "ROG 無線藍牙耳機 SPEEDNOVA",
-                  "id": "163533",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261123_19.jpg",
-                  "subtitle": "20261124~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；活動數量有限，售完為止。"
-                },
-                {
-                  "title": "MAMYPOKO 滿意寶寶 三麗鷗輕巧褲 L 186片／XL 162片",
-                  "id": "160901/160902",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261123_20.jpg",
-                  "subtitle": "20261124~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；活動數量有限，售完為止。"
-                },
-                {
-                  "title": "PANASONIC 國際牌 18公升變頻除濕機 F-YV36QNS",
-                  "id": "164153",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261123_21.jpg",
-                  "subtitle": "20261124~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；活動數量有限，售完為止。"
-                },
-                {
-                  "title": "ELECTROLUX 伊萊克斯 45公分獨立式洗碗機 EFS3060VWB",
-                  "id": "164606",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261123_22.jpg",
-                  "subtitle": "20261124~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；活動數量有限，售完為止。"
-                },
-                {
-                  "title": "0.6克拉圓形鑽石項鍊 14K白K金 VS2/I",
-                  "id": "2070172",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261123_23.jpg",
-                  "subtitle": "20261124~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；活動數量有限，售完為止。"
-                },
-                {
-                  "title": "1.0克拉圓形鑽石戒指 鉑金 VS2/I",
-                  "id": "2078692",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261123_24.jpg",
-                  "subtitle": "20261124~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；活動數量有限，售完為止。"
-                },
-                {
-                  "title": "BIODERMA 貝膚黛瑪 舒敏潔膚液組 850毫升×3入＋100毫升×2入",
-                  "id": "236795",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261123_25.jpg",
-                  "subtitle": "20261124~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；活動數量有限，售完為止。"
-                },
-                {
-                  "title": "M2 美度 超能膠原新生組 膠原飲50毫升×8包＋新生飲50毫升×8包＋水光飲35毫升×8包",
-                  "id": "249523",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261123_26.jpg",
-                  "subtitle": "20261124~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；活動數量有限，售完為止。"
-                },
-                {
-                  "title": "熟凍松葉蟹拼盤 600公克",
-                  "id": "415653/515653",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261123_27.jpg",
-                  "subtitle": "20261124~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；活動數量有限，售完為止。；商品實際內容以賣場實物為準。"
-                },
-                {
-                  "title": "BEURER 博依 床墊型電毯 雙人雙控長效型 TS26XXL 尺寸約140×150公分",
-                  "id": "592906",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261123_28.jpg",
-                  "subtitle": "20261124~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；活動數量有限，售完為止。；商品實際款式及尺寸以賣場陳列為準。"
-                },
-                {
-                  "title": "L’OREAL 巴黎萊雅 金緻護髮精油組 茉莉小蒼蘭100毫升×2入＋金色款30毫升×1入",
-                  "id": "1328989",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261123_29.jpg",
-                  "subtitle": "20261124~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；活動數量有限，售完為止。"
-                }
-              ]
-            }
-          },
-          {
-            "title": "20261123~20261126",
-            "subtitle": "20261123~20261126",
-            "type": "sub|textonly",
-            "thumbnail": "/black2026/20261122_01.jpg",
-            "extra": {
-              "extra": [
-                {
-                  "title": "ARIEL 極致雙效洗衣精補充包",
-                  "id": "",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261122_1002.jpg",
-                  "subtitle": "20261123~20261126",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；活動數量有限，售完為止。；商品實際內容以賣場實物為準。"
-                }
-              ]
-            }
-          },
-          {
-            "title": "20261123~20261206",
-            "subtitle": "20261123~20261206",
-            "type": "sub|textonly",
-            "thumbnail": "/black2026/20261122_01.jpg",
-            "extra": {
-              "extra": [
-                {
-                  "title": "HWA YUAN 華元 薯格格酸奶洋蔥口味 500公克",
-                  "id": "117731",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261122_01.jpg",
-                  "subtitle": "20261123~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；活動數量有限，售完為止。；商品實際內容以賣場實物為準。"
-                },
-                {
-                  "title": "WHIRLPOOL 17公斤洗衣機＋16公斤乾衣機 8TWFW6620HW＋8TWGD6622HW",
-                  "id": "130474",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261122_02.jpg",
-                  "subtitle": "20261123~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；活動數量有限，售完為止。"
-                },
-                {
-                  "title": "LG 蒸氣電子衣櫥 STYLER E523IR",
-                  "id": "138915",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261122_03.jpg",
-                  "subtitle": "20261123~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；活動數量有限，售完為止。"
-                },
-                {
-                  "title": "FEBREZE 風倍清 浴廁防霉防臭劑 每個7毫升 6個入",
-                  "id": "144061",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261122_04.jpg",
-                  "subtitle": "20261123~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；活動數量有限，售完為止。；商品實際包裝以賣場陳列為準。"
-                },
-                {
-                  "title": "PHILIPS 飛利浦 SONICARE 充電式智能電動護齦牙刷 HX3792 雙握柄／四刷頭 2入",
-                  "id": "144255",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261122_05.jpg",
-                  "subtitle": "20261123~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；活動數量有限，售完為止。"
-                },
-                {
-                  "title": "CERAVE 適樂膚 長效潤澤修護霜 每罐542公克 2罐入",
-                  "id": "1147055",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261122_06.jpg",
-                  "subtitle": "20261123~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；活動數量有限，售完為止。"
-                },
-                {
-                  "title": "DORMAKABA 四合一推拉智慧鎖 AS850",
-                  "id": "147390",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261122_07.jpg",
-                  "subtitle": "20261123~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；活動數量有限，售完為止。"
-                },
-                {
-                  "title": "LG 21公斤滾筒洗衣機 WD-S21VB",
-                  "id": "148867",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261122_08.jpg",
-                  "subtitle": "20261123~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；活動數量有限，售完為止。"
-                },
-                {
-                  "title": "MAMYPOKO 滿意寶寶 寶可夢晚安褲 XL-XXL 男孩／女孩 13-28公斤 88片入",
-                  "id": "153641/153643",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261122_09.jpg",
-                  "subtitle": "20261123~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；活動數量有限，售完為止。"
-                },
-                {
-                  "title": "ELECTROLUX 伊萊克斯 11/7公斤蒸氣滾筒洗脫烘衣機 EWW1123P5WC",
-                  "id": "155430",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261122_10.jpg",
-                  "subtitle": "20261123~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；活動數量有限，售完為止。"
-                },
-                {
-                  "title": "SEALY UNIVERSE 系列標準雙人床墊 尺寸約152×190公分",
-                  "id": "155765",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261122_11.jpg",
-                  "subtitle": "20261123~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；活動數量有限，售完為止。；商品實際款式與尺寸以賣場陳列為準。"
-                },
-                {
-                  "title": "CETAPHIL 舒特膚 極效修復乳 每瓶473毫升 2瓶入",
-                  "id": "156536",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261122_12.jpg",
-                  "subtitle": "20261123~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；活動數量有限，售完為止。"
-                },
-                {
-                  "title": "PALLADIUM 防水 VIBRAM 戶外運動鞋 男鞋／女鞋 美國尺寸男8-11、女5.5-7.5",
-                  "id": "156946/156947",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261122_13.jpg",
-                  "subtitle": "20261123~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；活動數量有限，售完為止。；商品實際款式及尺寸以賣場陳列為準。"
-                },
-                {
-                  "title": "NEXXUS 礦物純淨蓬鬆洗髮精／護髮乳 999毫升",
-                  "id": "159357/159911",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261122_14.jpg",
-                  "subtitle": "20261123~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；活動數量有限，售完為止。"
-                },
-                {
-                  "title": "SOFY 蘇菲 輕薄貼合衛生棉26公分 每包19片 6包入",
-                  "id": "160909",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261122_15.jpg",
-                  "subtitle": "20261123~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；活動數量有限，售完為止。"
-                },
-                {
-                  "title": "SOFY 蘇菲 輕薄貼合衛生棉30公分 每包17片 8包入",
-                  "id": "160910",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261122_16.jpg",
-                  "subtitle": "20261123~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；活動數量有限，售完為止。"
-                },
-                {
-                  "title": "KRONENBOURG 可倫堡 1664白啤酒 每罐330毫升 24罐入",
-                  "id": "162401",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261122_17.jpg",
-                  "subtitle": "20261123~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；活動數量有限，售完為止。；禁止酒駕，未滿十八歲禁止飲酒。"
-                },
-                {
-                  "title": "RECOLTE 電動食物處理機有線版 RCP-3",
-                  "id": "162967",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261122_18.jpg",
-                  "subtitle": "20261123~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；活動數量有限，售完為止。"
-                },
-                {
-                  "title": "ROBOROCK 石頭 洗地機 F25 ACE PRO WD5M14A",
-                  "id": "163011",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261122_19.jpg",
-                  "subtitle": "20261123~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；活動數量有限，售完為止。"
-                },
-                {
-                  "title": "SAMSUNG 85吋 NEO QLED 顯示器 QA85QN70HAXXZW",
-                  "id": "163017",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261122_20.jpg",
-                  "subtitle": "20261123~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；活動數量有限，售完為止。"
-                },
-                {
-                  "title": "SOLAR GARD 奈米陶瓷全車貼小型車 VX系列自選透光搭配",
-                  "id": "164147",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261122_21.jpg",
-                  "subtitle": "20261123~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；活動數量有限，售完為止。"
-                },
-                {
-                  "title": "ELECTROLUX 伊萊克斯 346公升 AI變頻雙門冰箱 EBM3402L-W",
-                  "id": "164603",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261122_22.jpg",
-                  "subtitle": "20261123~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；活動數量有限，售完為止。"
-                },
-                {
-                  "title": "SHARP 13/8公斤滾筒洗脫烘衣機 ES-FD13BT",
-                  "id": "164604",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261122_23.jpg",
-                  "subtitle": "20261123~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；活動數量有限，售完為止。"
-                },
-                {
-                  "title": "WHIRLPOOL 610公升對開冰箱 WF2X610NWTW",
-                  "id": "164605",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261122_24.jpg",
-                  "subtitle": "20261123~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；活動數量有限，售完為止。"
-                },
-                {
-                  "title": "SHARP 528公升四門對開冰箱 SJ-DF53F-SL",
-                  "id": "164608",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261122_25.jpg",
-                  "subtitle": "20261123~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；活動數量有限，售完為止。"
-                },
-                {
-                  "title": "PHILIPS 飛利浦 保管櫃 SMART SAFE SBX301",
-                  "id": "165407",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261122_26.jpg",
-                  "subtitle": "20261123~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；活動數量有限，售完為止。；僅限中壢店、台中店、大順店販售。"
-                },
-                {
-                  "title": "OLD SANFRANCISCO 老舊金山 拿鐵二合一 每包20公克 125包入",
-                  "id": "294541",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261122_27.jpg",
-                  "subtitle": "20261123~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；活動數量有限，售完為止。"
-                },
-                {
-                  "title": "STARBUCKS 星巴克 早餐綜合咖啡豆 1.13公斤",
-                  "id": "614575",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261122_28.jpg",
-                  "subtitle": "20261123~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；活動數量有限，售完為止。"
-                },
-                {
-                  "title": "ROLLKITCHEN 不鏽鋼盆沙拉蔬果脫水器 碗容量約4.5公升",
-                  "id": "670475",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261122_29.jpg",
-                  "subtitle": "20261123~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；活動數量有限，售完為止。"
-                },
-                {
-                  "title": "FRYE 雙人絨毛被三件組",
-                  "id": "1796287",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261122_30.jpg",
-                  "subtitle": "20261123~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；活動數量有限，售完為止。；商品實際款式及尺寸以賣場陳列為準。"
-                },
-                {
-                  "title": "CALVIN KLEIN 男刷毛襯衫外套 美國尺寸S-XL",
-                  "id": "2010526",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261122_31.jpg",
-                  "subtitle": "20261123~20261206",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；活動數量有限，售完為止。；商品實際款式及尺寸以賣場陳列為準。"
-                }
-              ]
-            }
-          },
-          {
-            "title": "線上 20261123~20261129",
-            "subtitle": "20261123~20261129",
-            "type": "sub|textonly",
-            "thumbnail": "/black2026/20261122_01.jpg",
-            "extra": {
-              "extra": [
-                {
-                  "title": "倍耐力輪胎",
-                  "id": "",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261122_2001.jpg",
-                  "subtitle": "20261123~20261129",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；活動數量有限，售完為止。；商品實際內容以賣場實物為準。"
-                },
-                {
-                  "title": "HP ELITEBOOK 635 AERO G11 13.3吋商用筆記型電腦",
-                  "id": "",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261122_2002.jpg",
-                  "subtitle": "20261123~20261129",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；活動數量有限，售完為止。；商品實際內容以賣場實物為準。"
-                },
-                {
-                  "title": "SOUNDCORE AI卡拉 OK 派對音箱",
-                  "id": "",
-                  "price": [],
-                  "discount": [],
-                  "type": "product",
-                  "thumbnail": "/black2026/20261122_2003.jpg",
-                  "subtitle": "20261123~20261129",
-                  "extra": "BLACK FRIDAY 黑色星期五優惠；活動數量有限，售完為止。；商品實際內容以賣場實物為準。"
+                  "price": [
+                    6999
+                  ],
+                  "discount": [
+                    1050
+                  ],
+                  "type": "product",
+                  "thumbnail": "/2026/20270108_1000_10.jpg",
+                  "subtitle": "20270118~20270214",
+                  "extra": "湯悅溫泉會館；住宿與使用條件以券面說明為準；活動期間 20270118~20270214；活動數量有限，售完為止。"
+                },
+                {
+                  "title": "小善存綜合維他命+鈣 100錠",
+                  "id": "18326",
+                  "price": [
+                    799
+                  ],
+                  "discount": [
+                    160
+                  ],
+                  "type": "product",
+                  "thumbnail": "/2026/20270108_1000_11.jpg",
+                  "subtitle": "20270118~20270214",
+                  "extra": "CENTRUM JUNIOR 小善存；活動期間 20270118~20270214；活動數量有限，售完為止。"
+                },
+                {
+                  "title": "欣表飛鳴錠 350錠×2瓶",
+                  "id": "776238",
+                  "price": [
+                    1039
+                  ],
+                  "discount": [],
+                  "type": "product",
+                  "thumbnail": "/2026/20270108_1000_12.jpg",
+                  "subtitle": "20270118~20270214",
+                  "extra": "專案活動售價1039元，圖片未列折扣金額；活動期間 20270118~20270214；活動數量有限，售完為止。"
+                },
+                {
+                  "title": "特優香檳干邑白蘭地 700毫升",
+                  "id": "145141",
+                  "price": [
+                    4879
+                  ],
+                  "discount": [
+                    980
+                  ],
+                  "type": "product",
+                  "thumbnail": "/2026/20270108_1000_13.jpg",
+                  "subtitle": "20270118~20270214",
+                  "extra": "REMY MARTIN 人頭馬；禁止酒駕，未滿十八歲禁止飲酒；活動期間 20270118~20270214；活動數量有限，售完為止。"
+                },
+                {
+                  "title": "總裁精選紅酒 750毫升",
+                  "id": "58357",
+                  "price": [
+                    465
+                  ],
+                  "discount": [
+                    96
+                  ],
+                  "type": "product",
+                  "thumbnail": "/2026/20270108_1000_14.jpg",
+                  "subtitle": "20270118~20270214",
+                  "extra": "SANTA HELENA 聖海倫娜；禁止酒駕，未滿十八歲禁止飲酒；活動期間 20270118~20270214；活動數量有限，售完為止。"
                 }
               ]
             }
@@ -4623,25 +2687,25 @@
       }
     },
     {
-      "title": "新商品預告 20261116~20261122",
+      "title": "新商品預告 20261207~20261213",
       "subtitle": "20250113~20250119",
       "type": "webview",
-      "thumbnail": "/2026/20261116_101_tb.jpg",
-      "extra": "/2026/20261116_101.jpg"
+      "thumbnail": "/2026/20261209_101_tb.jpg",
+      "extra": "/2026/20261209_101.jpg"
     },
     {
-      "title": "賣場展示及試吃活動 20261116~20261122",
+      "title": "賣場展示及試吃活動 20261207~20261213",
       "subtitle": "20250113~20250119",
       "type": "webview",
-      "thumbnail": "/2026/20261116_102_tb.jpg",
-      "extra": "/2026/20261116_102.jpg"
+      "thumbnail": "/2026/20261209_103_tb.jpg",
+      "extra": "/2026/20261209_103.jpg"
     },
     {
-      "title": "商品特展活動 20261026~20261122",
+      "title": "商品特展活動 20261123~20261222",
       "subtitle": "20250113~20250119",
       "type": "webview",
-      "thumbnail": "/limited/20261027_103_tb.jpg",
-      "extra": "/limited/20261027_103.jpg"
+      "thumbnail": "/2026/20261209_102_tb.jpg",
+      "extra": "/2026/20261209_102.jpg"
     }
   ],
   "promotion": [
