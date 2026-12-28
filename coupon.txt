@@ -1,5 +1,5 @@
 {
-  "version": "20260510",
+  "version": "20260511",
   "TA_NATIVE": "false",
   "AD2_NATIVE": "true",
   "ADBERT_NATIVE": "true",
@@ -3183,11 +3183,11 @@
       "extra": "/2027/20261228_103.jpg"
     },
     {
-      "title": "商品特展活動 20261123~20261222",
-      "subtitle": "20250113~20250119",
+      "title": "商品特展活動 20261221~20270121",
+      "subtitle": "20261221~20270121",
       "type": "webview",
-      "thumbnail": "/2026/20261209_102_tb.jpg",
-      "extra": "/2026/20261209_102.jpg"
+      "thumbnail": "/2027/20261228_102_tb.jpg",
+      "extra": "/2027/20261228_102.jpg"
     }
   ],
   "promotion": [
